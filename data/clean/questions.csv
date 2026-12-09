@@ -1,0 +1,4 @@
+question,label,student_code,student_text,teacher_code,teacher_text
+fair_race,Fair treatment: race & culture,s_q27,"How many of your teachers treat students of different races, cultures, or backgrounds equally?",t_q46,"School staff treat students of different races, cultures, or backgrounds equally."
+fair_gender,Fair treatment: gender and sexual orientation,s_q28,How many of your teachers treat students of different genders and/or sexual orientations equally?,t_q45,"School staff treat students of different genders, gender identities and expressions and sexual orientations equally."
+bullying,Bullying is rare,s_q45,"How often do students at this school harass, bully, or intimidate other students?",t_q47,"At this school students harass, bully, or intimidate other students."
