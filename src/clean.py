@@ -61,25 +61,26 @@ def main() -> None:
     responses = pd.concat([student_long, teacher_long], ignore_index=True)
     schools = load_schools(RAW / "demographic_snapshot_2022_2026.xlsx")
     questions = pd.DataFrame([
-            {"question": "fair_race", 
-            "label": "Fair treatment: race & culture",
-            "student_code": "s_q27",
-            "student_text": "How many of your teachers treat students of different races, cultures, or backgrounds equally?",
-            "teacher_code": "t_q46",
-            "teacher_text": "School staff treat students of different races, cultures, or backgrounds equally."},
-            {"question": "fair_gender", 
-            "label": "Fair treatment: gender and sexual orientation",
-            "student_code": "s_q28",
-            "student_text": "How many of your teachers treat students of different genders and/or sexual orientations equally?",
-            "teacher_code": "t_q45",
-            "teacher_text": "School staff treat students of different genders, gender identities and expressions and sexual orientations equally."},
-            {"question": "bullying", 
-            "label": "Bullying is rare",
-            "student_code": "s_q45",
-            "student_text": "How often do students at this school harass, bully, or intimidate other students?",
-            "teacher_code": "t_q47",
-            "teacher_text": "At this school students harass, bully, or intimidate other students."},
+        {"question": "fair_race", 
+        "label": "Fair treatment: race & culture",
+        "student_code": "s_q27",
+        "student_text": "How many of your teachers treat students of different races, cultures, or backgrounds equally?",
+        "teacher_code": "t_q46",
+        "teacher_text": "School staff treat students of different races, cultures, or backgrounds equally."},
+        {"question": "fair_gender", 
+        "label": "Fair treatment: gender and sexual orientation",
+        "student_code": "s_q28",
+        "student_text": "How many of your teachers treat students of different genders and/or sexual orientations equally?",
+        "teacher_code": "t_q45",
+        "teacher_text": "School staff treat students of different genders, gender identities and expressions and sexual orientations equally."},
+        {"question": "bullying", 
+        "label": "Bullying is rare",
+        "student_code": "s_q45",
+        "student_text": "How often do students at this school harass, bully, or intimidate other students?",
+        "teacher_code": "t_q47",
+        "teacher_text": "At this school students harass, bully, or intimidate other students."},
     ])
+    
     outputs = {"responses": responses, "schools": schools, "questions": questions}
     for name, df in outputs.items():
         df.to_csv(CLEAN / f"{name}.csv", index=False)
