@@ -1,0 +1,4 @@
+question,label,n_schools,avg_student_pct,avg_teacher_pct,avg_gap
+fair_gender,Fair treatment: gender and sexual orientation,994,0.792,0.969,0.177
+fair_race,Fair treatment: race & culture,994,0.82,0.962,0.142
+bullying,Bullying is rare,994,0.726,0.598,-0.128

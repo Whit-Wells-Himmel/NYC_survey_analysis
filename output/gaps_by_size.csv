@@ -1,0 +1,10 @@
+question,label,size_group,n_schools,avg_student_pct,avg_teacher_pct,avg_gap
+bullying,Bullying is rare,small,282,0.74,0.622,-0.118
+bullying,Bullying is rare,medium,597,0.719,0.596,-0.124
+bullying,Bullying is rare,large,115,0.722,0.551,-0.17
+fair_gender,Fair treatment: gender and sexual orientation,small,282,0.787,0.971,0.185
+fair_gender,Fair treatment: gender and sexual orientation,medium,597,0.791,0.969,0.178
+fair_gender,Fair treatment: gender and sexual orientation,large,115,0.809,0.961,0.152
+fair_race,Fair treatment: race & culture,small,282,0.808,0.968,0.16
+fair_race,Fair treatment: race & culture,medium,597,0.822,0.962,0.139
+fair_race,Fair treatment: race & culture,large,115,0.835,0.946,0.111

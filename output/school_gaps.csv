@@ -1,0 +1,2983 @@
+dbn,question,label,student_pct,teacher_pct,gap
+01M188,fair_race,Fair treatment: race & culture,1.0,1.0,0.0
+02M500,fair_race,Fair treatment: race & culture,1.0,1.0,0.0
+09X365,fair_race,Fair treatment: race & culture,1.0,1.0,0.0
+15K423,fair_race,Fair treatment: race & culture,0.94,1.0,0.06
+75K077,fair_race,Fair treatment: race & culture,0.99,1.0,0.01
+75R089,fair_race,Fair treatment: race & culture,1.0,1.0,0.0
+18K578,fair_race,Fair treatment: race & culture,0.99,1.0,0.01
+09X004,fair_race,Fair treatment: race & culture,0.98,1.0,0.02
+09X564,fair_race,Fair treatment: race & culture,0.96,0.97,0.01
+18K211,fair_race,Fair treatment: race & culture,0.97,1.0,0.03
+06M328,fair_race,Fair treatment: race & culture,0.98,1.0,0.02
+75X352,fair_race,Fair treatment: race & culture,1.0,1.0,0.0
+75R373,fair_race,Fair treatment: race & culture,0.99,0.95,-0.04
+08X636,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+10X319,fair_race,Fair treatment: race & culture,1.0,0.93,-0.07
+75X010,fair_race,Fair treatment: race & culture,1.0,0.98,-0.02
+75K053,fair_race,Fair treatment: race & culture,1.0,0.98,-0.02
+17K394,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+84X496,fair_race,Fair treatment: race & culture,0.96,1.0,0.04
+84M388,fair_race,Fair treatment: race & culture,0.98,1.0,0.02
+14K157,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+16K035,fair_race,Fair treatment: race & culture,0.96,0.95,-0.01
+84R077,fair_race,Fair treatment: race & culture,0.95,1.0,0.05
+08X537,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+18K617,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+02M411,fair_race,Fair treatment: race & culture,0.93,0.95,0.02
+05M692,fair_race,Fair treatment: race & culture,0.9,0.97,0.07
+06M423,fair_race,Fair treatment: race & culture,0.94,0.95,0.01
+11X265,fair_race,Fair treatment: race & culture,0.97,1.0,0.03
+24Q520,fair_race,Fair treatment: race & culture,0.9,0.96,0.06
+31R605,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+01M448,fair_race,Fair treatment: race & culture,0.95,0.94,-0.01
+02M475,fair_race,Fair treatment: race & culture,0.93,0.96,0.03
+04M310,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+13K430,fair_race,Fair treatment: race & culture,0.93,0.88,-0.05
+17K352,fair_race,Fair treatment: race & culture,0.98,1.0,0.02
+75X186,fair_race,Fair treatment: race & culture,1.0,1.0,0.0
+15K463,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+15K684,fair_race,Fair treatment: race & culture,0.96,0.95,-0.01
+75K396,fair_race,Fair treatment: race & culture,0.84,0.99,0.15
+01M650,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+04M435,fair_race,Fair treatment: race & culture,0.93,0.98,0.05
+04M555,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+25Q525,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+02M418,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+25Q540,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+02M376,fair_race,Fair treatment: race & culture,0.91,0.97,0.06
+09X350,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+14K449,fair_race,Fair treatment: race & culture,0.96,0.95,-0.01
+75M138,fair_race,Fair treatment: race & culture,0.81,0.94,0.13
+75Q811,fair_race,Fair treatment: race & culture,0.93,0.99,0.06
+75Q993,fair_race,Fair treatment: race & culture,0.86,0.9,0.04
+02M416,fair_race,Fair treatment: race & culture,0.95,1.0,0.05
+03M479,fair_race,Fair treatment: race & culture,0.88,0.89,0.01
+03M859,fair_race,Fair treatment: race & culture,0.98,1.0,0.02
+10X696,fair_race,Fair treatment: race & culture,0.98,0.9,-0.08
+25Q241,fair_race,Fair treatment: race & culture,0.92,0.92,0.0
+75X188,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+01M696,fair_race,Fair treatment: race & culture,0.91,0.91,0.0
+02M394,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+02M412,fair_race,Fair treatment: race & culture,0.93,0.94,0.01
+10X445,fair_race,Fair treatment: race & culture,0.93,0.95,0.02
+30Q300,fair_race,Fair treatment: race & culture,0.98,0.96,-0.02
+32K554,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+75K373,fair_race,Fair treatment: race & culture,0.95,0.99,0.04
+84K362,fair_race,Fair treatment: race & culture,0.9,0.93,0.03
+84K486,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+01M539,fair_race,Fair treatment: race & culture,0.95,1.0,0.05
+02M294,fair_race,Fair treatment: race & culture,0.9,0.97,0.07
+02M545,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+07X381,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+17K646,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+31R470,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+01M458,fair_race,Fair treatment: race & culture,0.94,0.94,0.0
+03M541,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+15K529,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+28Q687,fair_race,Fair treatment: race & culture,0.94,0.95,0.01
+30Q011,fair_race,Fair treatment: race & culture,0.99,1.0,0.01
+75Q177,fair_race,Fair treatment: race & culture,0.9,0.96,0.06
+02M507,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+14K577,fair_race,Fair treatment: race & culture,0.93,0.96,0.03
+16K898,fair_race,Fair treatment: race & culture,0.96,0.95,-0.01
+21K559,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+30Q501,fair_race,Fair treatment: race & culture,0.92,0.98,0.06
+75K753,fair_race,Fair treatment: race & culture,0.86,0.99,0.13
+02M414,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+02M542,fair_race,Fair treatment: race & culture,0.87,0.93,0.06
+02M560,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+03M243,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+03M256,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+14K454,fair_race,Fair treatment: race & culture,0.94,0.86,-0.08
+20K187,fair_race,Fair treatment: race & culture,0.92,0.98,0.06
+22K630,fair_race,Fair treatment: race & culture,0.82,0.93,0.11
+27Q297,fair_race,Fair treatment: race & culture,0.9,0.94,0.04
+28Q338,fair_race,Fair treatment: race & culture,0.84,0.92,0.08
+75K370,fair_race,Fair treatment: race & culture,0.81,0.95,0.14
+75X012,fair_race,Fair treatment: race & culture,0.95,1.0,0.05
+02M392,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+02M575,fair_race,Fair treatment: race & culture,0.69,0.95,0.26
+02M630,fair_race,Fair treatment: race & culture,0.93,0.93,0.0
+03M485,fair_race,Fair treatment: race & culture,0.91,0.91,0.0
+21K095,fair_race,Fair treatment: race & culture,0.89,0.99,0.1
+24Q293,fair_race,Fair treatment: race & culture,0.81,0.98,0.17
+03M334,fair_race,Fair treatment: race & culture,0.96,0.96,0.0
+07X557,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+12X446,fair_race,Fair treatment: race & culture,0.87,0.92,0.05
+14K318,fair_race,Fair treatment: race & culture,0.95,0.99,0.04
+24Q744,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+75K231,fair_race,Fair treatment: race & culture,0.88,0.96,0.08
+75Q752,fair_race,Fair treatment: race & culture,0.88,0.94,0.06
+84K536,fair_race,Fair treatment: race & culture,0.95,0.93,-0.02
+02M442,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+08X377,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+10X437,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+28Q620,fair_race,Fair treatment: race & culture,0.85,0.87,0.02
+30Q472,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+75Q277,fair_race,Fair treatment: race & culture,0.83,0.95,0.12
+84M424,fair_race,Fair treatment: race & culture,0.87,0.97,0.1
+02M580,fair_race,Fair treatment: race & culture,0.83,0.82,-0.01
+07X359,fair_race,Fair treatment: race & culture,0.98,1.0,0.02
+07X427,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+22K405,fair_race,Fair treatment: race & culture,0.9,0.92,0.02
+31R047,fair_race,Fair treatment: race & culture,0.91,0.93,0.02
+75M721,fair_race,Fair treatment: race & culture,0.87,0.81,-0.06
+75X017,fair_race,Fair treatment: race & culture,0.79,0.95,0.16
+03M258,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+06M311,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+21K572,fair_race,Fair treatment: race & culture,0.85,0.87,0.02
+24Q296,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+24Q600,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+27Q047,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+31R064,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+01M184,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+02M288,fair_race,Fair treatment: race & culture,0.87,0.86,-0.01
+02M550,fair_race,Fair treatment: race & culture,0.71,1.0,0.29
+02M565,fair_race,Fair treatment: race & culture,0.83,0.93,0.1
+21K728,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+24Q087,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+24Q610,fair_race,Fair treatment: race & culture,0.85,0.95,0.1
+28Q328,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+28Q440,fair_race,Fair treatment: race & culture,0.87,0.96,0.09
+30Q580,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+75Q721,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+02M047,fair_race,Fair treatment: race & culture,0.86,0.93,0.07
+02M177,fair_race,Fair treatment: race & culture,0.95,1.0,0.05
+02M260,fair_race,Fair treatment: race & culture,0.93,0.85,-0.08
+02M400,fair_race,Fair treatment: race & culture,0.86,0.93,0.07
+04M495,fair_race,Fair treatment: race & culture,0.91,0.97,0.06
+09X260,fair_race,Fair treatment: race & culture,0.87,0.94,0.07
+10X397,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+10X442,fair_race,Fair treatment: race & culture,0.87,0.97,0.1
+13K963,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+15K448,fair_race,Fair treatment: race & culture,0.9,0.95,0.05
+15K698,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+24Q299,fair_race,Fair treatment: race & culture,0.93,0.94,0.01
+75K811,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+75M811,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+02M282,fair_race,Fair treatment: race & culture,0.91,0.98,0.07
+02M896,fair_race,Fair treatment: race & culture,0.93,0.97,0.04
+10X308,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+25Q294,fair_race,Fair treatment: race & culture,0.89,0.95,0.06
+31R034,fair_race,Fair treatment: race & culture,0.79,0.99,0.2
+02M255,fair_race,Fair treatment: race & culture,0.95,0.96,0.01
+02M316,fair_race,Fair treatment: race & culture,0.81,0.9,0.09
+02M459,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+08X452,fair_race,Fair treatment: race & culture,0.79,0.97,0.18
+12X641,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+15K429,fair_race,Fair treatment: race & culture,0.93,0.96,0.03
+19K089,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+20K163,fair_race,Fair treatment: race & culture,0.92,0.93,0.01
+24Q550,fair_race,Fair treatment: race & culture,0.84,0.98,0.14
+01M292,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+02M374,fair_race,Fair treatment: race & culture,0.9,0.97,0.07
+02M425,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+02M531,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+02M605,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+06M528,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+09X229,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+14K474,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+19K659,fair_race,Fair treatment: race & culture,0.81,0.85,0.04
+24Q113,fair_race,Fair treatment: race & culture,0.92,0.96,0.04
+26Q430,fair_race,Fair treatment: race & culture,0.88,0.95,0.07
+75X168,fair_race,Fair treatment: race & culture,0.88,0.98,0.1
+01M515,fair_race,Fair treatment: race & culture,0.8,0.98,0.18
+02M397,fair_race,Fair treatment: race & culture,0.97,0.78,-0.19
+02M420,fair_race,Fair treatment: race & culture,0.82,0.92,0.1
+02M551,fair_race,Fair treatment: race & culture,0.87,0.93,0.06
+06M187,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+06M467,fair_race,Fair treatment: race & culture,0.7,0.95,0.25
+12X479,fair_race,Fair treatment: race & culture,0.6,1.0,0.4
+15K442,fair_race,Fair treatment: race & culture,0.87,0.9,0.03
+21K121,fair_race,Fair treatment: race & culture,0.82,0.98,0.16
+24Q264,fair_race,Fair treatment: race & culture,0.77,0.96,0.19
+30Q258,fair_race,Fair treatment: race & culture,0.82,0.98,0.16
+30Q301,fair_race,Fair treatment: race & culture,0.82,0.93,0.11
+75K369,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+03M247,fair_race,Fair treatment: race & culture,0.87,0.89,0.02
+06M324,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+06M463,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+06M552,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+07X298,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+07X334,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+07X495,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+08X312,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+13K439,fair_race,Fair treatment: race & culture,0.82,0.96,0.14
+19K171,fair_race,Fair treatment: race & culture,0.82,0.96,0.14
+23K643,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+23K647,fair_race,Fair treatment: race & culture,0.8,0.64,-0.16
+24Q560,fair_race,Fair treatment: race & culture,0.86,0.86,0.0
+26Q074,fair_race,Fair treatment: race & culture,0.91,0.98,0.07
+27Q323,fair_race,Fair treatment: race & culture,0.89,0.97,0.08
+30Q122,fair_race,Fair treatment: race & culture,0.91,0.99,0.08
+31R007,fair_race,Fair treatment: race & culture,0.86,0.95,0.09
+75Q009,fair_race,Fair treatment: race & culture,0.79,0.95,0.16
+84X486,fair_race,Fair treatment: race & culture,0.87,0.95,0.08
+01M450,fair_race,Fair treatment: race & culture,0.86,0.97,0.11
+02M413,fair_race,Fair treatment: race & culture,0.9,0.95,0.05
+02M533,fair_race,Fair treatment: race & culture,0.86,0.98,0.12
+03M054,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+03M417,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+06M346,fair_race,Fair treatment: race & culture,0.81,0.98,0.17
+10X213,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+12X251,fair_race,Fair treatment: race & culture,0.84,0.84,0.0
+14K558,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+15K667,fair_race,Fair treatment: race & culture,0.84,0.84,0.0
+20K490,fair_race,Fair treatment: race & culture,0.86,0.96,0.1
+24Q058,fair_race,Fair treatment: race & culture,0.88,0.96,0.08
+24Q236,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+27Q324,fair_race,Fair treatment: race & culture,0.8,0.89,0.09
+27Q650,fair_race,Fair treatment: race & culture,0.83,0.84,0.01
+31R600,fair_race,Fair treatment: race & culture,0.79,0.92,0.13
+32K562,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+84X395,fair_race,Fair treatment: race & culture,0.82,0.97,0.15
+02M289,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+02M519,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+02M529,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+05M148,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+05M285,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+07X527,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+07X625,fair_race,Fair treatment: race & culture,0.81,0.88,0.07
+08X131,fair_race,Fair treatment: race & culture,0.86,0.97,0.11
+10X434,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+10X477,fair_race,Fair treatment: race & culture,0.83,0.94,0.11
+13K595,fair_race,Fair treatment: race & culture,0.89,0.95,0.06
+15K443,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+18K629,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+24Q455,fair_race,Fair treatment: race & culture,0.84,0.94,0.1
+24Q530,fair_race,Fair treatment: race & culture,0.86,0.93,0.07
+25Q263,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+27Q302,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+31R075,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+31R455,fair_race,Fair treatment: race & culture,0.86,0.95,0.09
+84X471,fair_race,Fair treatment: race & culture,0.81,0.98,0.17
+84X597,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+02M408,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+02M543,fair_race,Fair treatment: race & culture,0.88,0.97,0.09
+04M505,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+05M286,fair_race,Fair treatment: race & culture,0.92,0.9,-0.02
+06M223,fair_race,Fair treatment: race & culture,0.94,0.97,0.03
+09X303,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+12X480,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+14K685,fair_race,Fair treatment: race & culture,0.82,0.95,0.13
+17K408,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+20K505,fair_race,Fair treatment: race & culture,0.84,0.93,0.09
+27Q308,fair_race,Fair treatment: race & culture,0.85,0.98,0.13
+30Q417,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+30Q575,fair_race,Fair treatment: race & culture,0.79,0.83,0.04
+75M226,fair_race,Fair treatment: race & culture,0.84,0.95,0.11
+75X721,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+84K970,fair_race,Fair treatment: race & culture,0.94,1.0,0.06
+84X393,fair_race,Fair treatment: race & culture,0.88,0.93,0.05
+84X553,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+84X611,fair_race,Fair treatment: race & culture,0.84,0.91,0.07
+02M313,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+02M437,fair_race,Fair treatment: race & culture,0.75,0.85,0.1
+02M438,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+03M245,fair_race,Fair treatment: race & culture,0.95,1.0,0.05
+03M610,fair_race,Fair treatment: race & culture,0.81,0.97,0.16
+06M210,fair_race,Fair treatment: race & culture,0.86,0.97,0.11
+06M368,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+09X517,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+10X546,fair_race,Fair treatment: race & culture,0.75,0.87,0.12
+11X288,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+12X550,fair_race,Fair treatment: race & culture,0.79,0.91,0.12
+16K267,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+17K382,fair_race,Fair treatment: race & culture,0.8,0.91,0.11
+21K337,fair_race,Fair treatment: race & culture,0.69,1.0,0.31
+21K344,fair_race,Fair treatment: race & culture,0.81,0.97,0.16
+28Q680,fair_race,Fair treatment: race & culture,0.78,0.84,0.06
+30Q502,fair_race,Fair treatment: race & culture,0.8,0.97,0.17
+30Q555,fair_race,Fair treatment: race & culture,0.78,0.89,0.11
+84K758,fair_race,Fair treatment: race & culture,0.87,0.98,0.11
+84Q083,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+84X489,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+07X379,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+09X327,fair_race,Fair treatment: race & culture,0.85,0.75,-0.1
+10X284,fair_race,Fair treatment: race & culture,0.8,0.94,0.14
+17K354,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+19K618,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+20K609,fair_race,Fair treatment: race & culture,0.78,0.94,0.16
+24Q311,fair_race,Fair treatment: race & culture,0.76,0.98,0.22
+25Q281,fair_race,Fair treatment: race & culture,0.87,0.96,0.09
+30Q010,fair_race,Fair treatment: race & culture,0.81,0.96,0.15
+84Q321,fair_race,Fair treatment: race & culture,0.86,0.98,0.12
+02M432,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+02M615,fair_race,Fair treatment: race & culture,0.88,0.96,0.08
+09X403,fair_race,Fair treatment: race & culture,0.67,0.94,0.27
+10X549,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+11X083,fair_race,Fair treatment: race & culture,0.81,0.99,0.18
+19K583,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+21K239,fair_race,Fair treatment: race & culture,0.9,0.97,0.07
+21K348,fair_race,Fair treatment: race & culture,0.72,0.86,0.14
+22K555,fair_race,Fair treatment: race & culture,0.88,0.97,0.09
+24Q049,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+25Q252,fair_race,Fair treatment: race & culture,0.85,0.98,0.13
+27Q232,fair_race,Fair treatment: race & culture,0.88,0.97,0.09
+30Q078,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+30Q235,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+32K162,fair_race,Fair treatment: race & culture,0.86,0.98,0.12
+75K771,fair_race,Fair treatment: race & culture,0.83,0.98,0.15
+01M378,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+02M139,fair_race,Fair treatment: race & culture,0.83,0.97,0.14
+02M280,fair_race,Fair treatment: race & culture,0.84,0.92,0.08
+06M293,fair_race,Fair treatment: race & culture,0.8,0.92,0.12
+06M540,fair_race,Fair treatment: race & culture,0.83,0.95,0.12
+07X223,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+09X227,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+10X228,fair_race,Fair treatment: race & culture,0.86,0.96,0.1
+10X374,fair_race,Fair treatment: race & culture,0.78,0.98,0.2
+11X108,fair_race,Fair treatment: race & culture,0.83,0.96,0.13
+11X508,fair_race,Fair treatment: race & culture,0.82,0.95,0.13
+15K656,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+19K965,fair_race,Fair treatment: race & culture,0.93,0.9,-0.03
+20K445,fair_race,Fair treatment: race & culture,0.84,0.9,0.06
+20K936,fair_race,Fair treatment: race & culture,0.85,0.98,0.13
+21K525,fair_race,Fair treatment: race & culture,0.87,0.91,0.04
+22K207,fair_race,Fair treatment: race & culture,0.87,0.94,0.07
+24Q102,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+25Q240,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+26Q495,fair_race,Fair treatment: race & culture,0.85,0.96,0.11
+28Q350,fair_race,Fair treatment: race & culture,0.81,0.78,-0.03
+28Q686,fair_race,Fair treatment: race & culture,0.8,0.98,0.18
+29Q313,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+30Q291,fair_race,Fair treatment: race & culture,0.9,0.97,0.07
+32K349,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+75K036,fair_race,Fair treatment: race & culture,0.83,0.97,0.14
+84K417,fair_race,Fair treatment: race & culture,0.69,0.86,0.17
+84X539,fair_race,Fair treatment: race & culture,0.83,0.94,0.11
+02M114,fair_race,Fair treatment: race & culture,0.92,0.93,0.01
+02M276,fair_race,Fair treatment: race & culture,0.85,0.93,0.08
+02M303,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+02M449,fair_race,Fair treatment: race & culture,0.79,0.97,0.18
+06M462,fair_race,Fair treatment: race & culture,0.82,0.88,0.06
+08X320,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+09X324,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+10X353,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+11X509,fair_race,Fair treatment: race & culture,0.74,0.96,0.22
+11X542,fair_race,Fair treatment: race & culture,0.85,0.94,0.09
+13K492,fair_race,Fair treatment: race & culture,0.93,0.96,0.03
+14K071,fair_race,Fair treatment: race & culture,0.84,0.98,0.14
+14K488,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+19K663,fair_race,Fair treatment: race & culture,0.75,0.93,0.18
+20K180,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+20K407,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+31R440,fair_race,Fair treatment: race & culture,0.83,0.98,0.15
+31R460,fair_race,Fair treatment: race & culture,0.81,0.88,0.07
+32K556,fair_race,Fair treatment: race & culture,0.82,0.92,0.1
+75M094,fair_race,Fair treatment: race & culture,0.9,0.96,0.06
+84X398,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+84X610,fair_race,Fair treatment: race & culture,0.74,0.96,0.22
+02M308,fair_race,Fair treatment: race & culture,0.87,0.95,0.08
+03M307,fair_race,Fair treatment: race & culture,0.79,0.93,0.14
+06M143,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+06M348,fair_race,Fair treatment: race & culture,0.84,0.88,0.04
+08X424,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+08X561,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+12X682,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+14K610,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+15K676,fair_race,Fair treatment: race & culture,0.93,0.8,-0.13
+19K764,fair_race,Fair treatment: race & culture,0.75,0.83,0.08
+20K229,fair_race,Fair treatment: race & culture,0.86,0.98,0.12
+20K485,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+21K410,fair_race,Fair treatment: race & culture,0.82,0.97,0.15
+22K535,fair_race,Fair treatment: race & culture,0.85,0.87,0.02
+22K890,fair_race,Fair treatment: race & culture,0.89,0.97,0.08
+24Q485,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+24Q585,fair_race,Fair treatment: race & culture,0.86,0.96,0.1
+25Q670,fair_race,Fair treatment: race & culture,0.77,0.89,0.12
+26Q067,fair_race,Fair treatment: race & culture,0.87,0.98,0.11
+27Q207,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+27Q314,fair_race,Fair treatment: race & culture,0.83,0.96,0.13
+28Q287,fair_race,Fair treatment: race & culture,0.79,0.75,-0.04
+28Q505,fair_race,Fair treatment: race & culture,0.78,0.96,0.18
+30Q204,fair_race,Fair treatment: race & culture,0.85,0.98,0.13
+30Q227,fair_race,Fair treatment: race & culture,0.86,0.96,0.1
+30Q445,fair_race,Fair treatment: race & culture,0.77,0.89,0.12
+31R026,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+32K168,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+75X723,fair_race,Fair treatment: race & culture,0.69,0.98,0.29
+84M707,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+84Q380,fair_race,Fair treatment: race & culture,0.83,0.93,0.1
+84X429,fair_race,Fair treatment: race & culture,0.75,0.98,0.23
+84X620,fair_race,Fair treatment: race & culture,0.91,0.96,0.05
+02M104,fair_race,Fair treatment: race & culture,0.9,0.97,0.07
+02M312,fair_race,Fair treatment: race & culture,0.91,0.94,0.03
+02M489,fair_race,Fair treatment: race & culture,0.83,0.96,0.13
+02M534,fair_race,Fair treatment: race & culture,0.87,0.85,-0.02
+02M544,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+05M362,fair_race,Fair treatment: race & culture,0.89,0.81,-0.08
+08X432,fair_race,Fair treatment: race & culture,0.74,0.94,0.2
+08X530,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+11X249,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+11X418,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+14K084,fair_race,Fair treatment: race & culture,0.87,0.99,0.12
+14K126,fair_race,Fair treatment: race & culture,0.93,0.8,-0.13
+15K497,fair_race,Fair treatment: race & culture,0.87,0.94,0.07
+17K524,fair_race,Fair treatment: race & culture,0.72,0.96,0.24
+20K259,fair_race,Fair treatment: race & culture,0.86,0.95,0.09
+21K540,fair_race,Fair treatment: race & culture,0.84,0.95,0.11
+22K425,fair_race,Fair treatment: race & culture,0.79,0.98,0.19
+26Q172,fair_race,Fair treatment: race & culture,0.87,0.94,0.07
+26Q415,fair_race,Fair treatment: race & culture,0.83,0.9,0.07
+27Q475,fair_race,Fair treatment: race & culture,0.77,0.92,0.15
+28Q284,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+31R048,fair_race,Fair treatment: race & culture,0.8,0.96,0.16
+31R445,fair_race,Fair treatment: race & culture,0.83,0.97,0.14
+84X491,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+84X629,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+01M332,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+02M131,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+02M305,fair_race,Fair treatment: race & culture,0.92,1.0,0.08
+02M600,fair_race,Fair treatment: race & culture,0.84,0.96,0.12
+04M012,fair_race,Fair treatment: race & culture,0.88,0.96,0.08
+04M224,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+06M018,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+07X005,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+07X221,fair_race,Fair treatment: race & culture,0.87,0.94,0.07
+07X473,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+10X206,fair_race,Fair treatment: race & culture,0.73,0.95,0.22
+13K266,fair_race,Fair treatment: race & culture,0.94,1.0,0.06
+17K138,fair_race,Fair treatment: race & culture,0.86,0.93,0.07
+17K751,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+24Q077,fair_race,Fair treatment: race & culture,0.72,0.98,0.26
+25Q499,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+28Q325,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+30Q145,fair_race,Fair treatment: race & culture,0.83,0.94,0.11
+32K552,fair_race,Fair treatment: race & culture,0.83,0.95,0.12
+84M202,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+84M284,fair_race,Fair treatment: race & culture,0.78,0.89,0.11
+84X165,fair_race,Fair treatment: race & culture,0.86,0.96,0.1
+02M419,fair_race,Fair treatment: race & culture,0.83,0.93,0.1
+02M427,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+02M655,fair_race,Fair treatment: race & culture,0.84,0.97,0.13
+03M291,fair_race,Fair treatment: race & culture,0.84,0.87,0.03
+05M161,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+06M278,fair_race,Fair treatment: race & culture,0.81,0.96,0.15
+07X224,fair_race,Fair treatment: race & culture,0.78,0.92,0.14
+08X302,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+09X250,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+10X280,fair_race,Fair treatment: race & culture,0.85,0.94,0.09
+10X438,fair_race,Fair treatment: race & culture,0.87,0.93,0.06
+10X439,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+11X105,fair_race,Fair treatment: race & culture,0.89,0.96,0.07
+12X242,fair_race,Fair treatment: race & culture,0.79,0.98,0.19
+12X341,fair_race,Fair treatment: race & culture,0.87,0.95,0.08
+13K605,fair_race,Fair treatment: race & culture,0.75,0.97,0.22
+14K050,fair_race,Fair treatment: race & culture,0.87,0.98,0.11
+14K478,fair_race,Fair treatment: race & culture,0.78,0.95,0.17
+14K582,fair_race,Fair treatment: race & culture,0.85,0.97,0.12
+15K051,fair_race,Fair treatment: race & culture,0.89,0.83,-0.06
+15K592,fair_race,Fair treatment: race & culture,0.65,1.0,0.35
+18K635,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+19K760,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+20K686,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+21K228,fair_race,Fair treatment: race & culture,0.82,0.96,0.14
+22K611,fair_race,Fair treatment: race & culture,0.75,0.91,0.16
+23K644,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+25Q189,fair_race,Fair treatment: race & culture,0.82,0.98,0.16
+25Q425,fair_race,Fair treatment: race & culture,0.78,0.96,0.18
+26Q216,fair_race,Fair treatment: race & culture,0.86,0.92,0.06
+28Q310,fair_race,Fair treatment: race & culture,0.83,0.91,0.08
+29Q492,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+84X202,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+03M333,fair_race,Fair treatment: race & culture,0.83,0.97,0.14
+07X500,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+08X558,fair_race,Fair treatment: race & culture,0.82,0.93,0.11
+09X252,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+09X361,fair_race,Fair treatment: race & culture,0.86,0.98,0.12
+09X505,fair_race,Fair treatment: race & culture,0.79,0.98,0.19
+10X003,fair_race,Fair treatment: race & culture,0.76,0.95,0.19
+10X015,fair_race,Fair treatment: race & culture,0.82,0.88,0.06
+14K561,fair_race,Fair treatment: race & culture,0.88,0.94,0.06
+16K765,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+19K452,fair_race,Fair treatment: race & culture,0.68,1.0,0.32
+19K661,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+20K201,fair_race,Fair treatment: race & culture,0.83,0.99,0.16
+21K096,fair_race,Fair treatment: race & culture,0.8,0.95,0.15
+23K514,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+24Q119,fair_race,Fair treatment: race & culture,0.83,0.95,0.12
+24Q267,fair_race,Fair treatment: race & culture,0.78,0.92,0.14
+27Q480,fair_race,Fair treatment: race & culture,0.8,0.97,0.17
+28Q896,fair_race,Fair treatment: race & culture,0.75,0.95,0.2
+29Q326,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+30Q286,fair_race,Fair treatment: race & culture,0.84,0.86,0.02
+32K403,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+75R025,fair_race,Fair treatment: race & culture,0.74,0.98,0.24
+01M034,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+02M399,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+03M403,fair_race,Fair treatment: race & culture,0.78,0.91,0.13
+04M108,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+07X548,fair_race,Fair treatment: race & culture,0.81,0.91,0.1
+08X293,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+09X412,fair_race,Fair treatment: race & culture,0.77,0.96,0.19
+10X141,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+10X225,fair_race,Fair treatment: race & culture,0.8,0.88,0.08
+11X514,fair_race,Fair treatment: race & culture,0.8,0.93,0.13
+11X529,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+12X388,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+13K301,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+16K498,fair_race,Fair treatment: race & culture,0.7,0.93,0.23
+17K537,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+18K588,fair_race,Fair treatment: race & culture,0.69,1.0,0.31
+18K642,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+19K507,fair_race,Fair treatment: race & culture,0.84,0.92,0.08
+21K303,fair_race,Fair treatment: race & culture,0.77,0.95,0.18
+21K620,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+23K155,fair_race,Fair treatment: race & culture,0.82,0.96,0.14
+24Q005,fair_race,Fair treatment: race & culture,0.81,0.98,0.17
+24Q073,fair_race,Fair treatment: race & culture,0.84,0.95,0.11
+25Q194,fair_race,Fair treatment: race & culture,0.85,0.99,0.14
+27Q137,fair_race,Fair treatment: race & culture,0.82,0.99,0.17
+29Q272,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+31R072,fair_race,Fair treatment: race & culture,0.84,0.97,0.13
+75M169,fair_race,Fair treatment: race & culture,0.57,0.96,0.39
+84X255,fair_race,Fair treatment: race & culture,0.86,0.94,0.08
+84X345,fair_race,Fair treatment: race & culture,0.84,0.98,0.14
+84X387,fair_race,Fair treatment: race & culture,0.87,0.96,0.09
+01M140,fair_race,Fair treatment: race & culture,0.82,0.88,0.06
+02M546,fair_race,Fair treatment: race & culture,0.85,0.9,0.05
+03M402,fair_race,Fair treatment: race & culture,0.77,0.95,0.18
+03M860,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+06M468,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+09X329,fair_race,Fair treatment: race & culture,0.84,0.96,0.12
+10X264,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+10X440,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+11X275,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+11X513,fair_race,Fair treatment: race & culture,0.74,0.96,0.22
+13K616,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+15K088,fair_race,Fair treatment: race & culture,0.84,0.97,0.13
+18K566,fair_race,Fair treatment: race & culture,0.77,0.95,0.18
+18K576,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+18K633,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+19K654,fair_race,Fair treatment: race & culture,0.87,0.95,0.08
+20K062,fair_race,Fair treatment: race & culture,0.8,0.96,0.16
+21K098,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+22K078,fair_race,Fair treatment: race & culture,0.82,0.95,0.13
+24Q093,fair_race,Fair treatment: race & culture,0.81,0.97,0.16
+26Q315,fair_race,Fair treatment: race & culture,0.84,0.95,0.11
+27Q053,fair_race,Fair treatment: race & culture,0.83,0.96,0.13
+27Q146,fair_race,Fair treatment: race & culture,0.92,0.98,0.06
+32K384,fair_race,Fair treatment: race & culture,0.9,0.91,0.01
+84K360,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+84M353,fair_race,Fair treatment: race & culture,0.77,0.94,0.17
+84Q298,fair_race,Fair treatment: race & culture,0.91,0.97,0.06
+84Q359,fair_race,Fair treatment: race & culture,0.81,0.96,0.15
+84Q428,fair_race,Fair treatment: race & culture,0.81,0.95,0.14
+84X419,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+84X635,fair_race,Fair treatment: race & culture,0.74,0.88,0.14
+08X071,fair_race,Fair treatment: race & culture,0.84,0.99,0.15
+08X348,fair_race,Fair treatment: race & culture,0.75,0.96,0.21
+08X371,fair_race,Fair treatment: race & culture,0.87,0.97,0.1
+09X568,fair_race,Fair treatment: race & culture,0.84,0.97,0.13
+10X363,fair_race,Fair treatment: race & culture,0.78,0.95,0.17
+10X447,fair_race,Fair treatment: race & culture,0.77,0.95,0.18
+11X019,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+11X181,fair_race,Fair treatment: race & culture,0.85,0.96,0.11
+11X545,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+11X556,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+14K614,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+16K681,fair_race,Fair treatment: race & culture,0.81,0.91,0.1
+17K353,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+19K510,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+19K639,fair_race,Fair treatment: race & culture,0.78,0.94,0.16
+19K935,fair_race,Fair treatment: race & culture,0.79,0.93,0.14
+24Q128,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+25Q460,fair_race,Fair treatment: race & culture,0.76,0.88,0.12
+27Q319,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+28Q157,fair_race,Fair treatment: race & culture,0.89,0.94,0.05
+28Q217,fair_race,Fair treatment: race & culture,0.83,0.94,0.11
+31R085,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+32K045,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+84K037,fair_race,Fair treatment: race & culture,0.82,0.96,0.14
+84K473,fair_race,Fair treatment: race & culture,0.76,0.95,0.19
+84K730,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+84X364,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+02M135,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+02M217,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+02M393,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+03M862,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+04M680,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+05M046,fair_race,Fair treatment: race & culture,0.87,0.93,0.06
+05M514,fair_race,Fair treatment: race & culture,0.81,0.93,0.12
+05M670,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+08X101,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+08X405,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+10X433,fair_race,Fair treatment: race & culture,0.65,1.0,0.35
+11X194,fair_race,Fair treatment: race & culture,0.72,0.85,0.13
+11X299,fair_race,Fair treatment: race & culture,0.8,0.96,0.16
+11X468,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+12X521,fair_race,Fair treatment: race & culture,0.74,0.97,0.23
+13K351,fair_race,Fair treatment: race & culture,0.89,0.95,0.06
+14K477,fair_race,Fair treatment: race & culture,0.73,0.9,0.17
+15K464,fair_race,Fair treatment: race & culture,0.82,0.9,0.08
+15K821,fair_race,Fair treatment: race & culture,0.82,0.89,0.07
+17K002,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+17K548,fair_race,Fair treatment: race & culture,0.76,0.93,0.17
+18K637,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+19K683,fair_race,Fair treatment: race & culture,0.76,0.92,0.16
+21K099,fair_race,Fair treatment: race & culture,0.72,0.98,0.26
+21K281,fair_race,Fair treatment: race & culture,0.77,0.9,0.13
+25Q185,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+30Q367,fair_race,Fair treatment: race & culture,0.82,0.92,0.1
+31R024,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+31R450,fair_race,Fair treatment: race & culture,0.86,0.97,0.11
+32K291,fair_race,Fair treatment: race & culture,0.76,0.91,0.15
+84Q705,fair_race,Fair treatment: race & culture,0.82,0.95,0.13
+84Q706,fair_race,Fair treatment: race & culture,0.86,0.95,0.09
+84X346,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+84X389,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+84X612,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+02M126,fair_race,Fair treatment: race & culture,0.84,0.96,0.12
+03M494,fair_race,Fair treatment: race & culture,0.78,0.85,0.07
+04M825,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+05M517,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+06M366,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+07X551,fair_race,Fair treatment: race & culture,0.82,0.98,0.16
+09X263,fair_race,Fair treatment: race & culture,0.74,0.89,0.15
+09X454,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+09X594,fair_race,Fair treatment: race & culture,0.8,0.96,0.16
+10X237,fair_race,Fair treatment: race & culture,0.76,0.96,0.2
+10X268,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+10X368,fair_race,Fair treatment: race & culture,0.82,0.97,0.15
+11X290,fair_race,Fair treatment: race & culture,0.65,1.0,0.35
+13K527,fair_race,Fair treatment: race & culture,0.74,0.97,0.23
+17K122,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+17K547,fair_race,Fair treatment: race & culture,0.86,0.92,0.06
+20K104,fair_race,Fair treatment: race & culture,0.86,0.98,0.12
+23K664,fair_race,Fair treatment: race & culture,0.75,0.94,0.19
+25Q285,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+30Q127,fair_race,Fair treatment: race & culture,0.74,0.94,0.2
+30Q230,fair_race,Fair treatment: race & culture,0.82,0.86,0.04
+31R080,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+75K140,fair_race,Fair treatment: race & culture,0.66,1.0,0.34
+75X754,fair_race,Fair treatment: race & culture,0.75,0.94,0.19
+84K895,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+84X460,fair_race,Fair treatment: race & culture,0.78,0.93,0.15
+02M298,fair_race,Fair treatment: race & culture,0.81,0.97,0.16
+02M422,fair_race,Fair treatment: race & culture,0.76,0.92,0.16
+09X218,fair_race,Fair treatment: race & culture,0.85,0.96,0.11
+09X241,fair_race,Fair treatment: race & culture,0.82,0.96,0.14
+11X127,fair_race,Fair treatment: race & culture,0.81,0.98,0.17
+12X316,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+27Q260,fair_race,Fair treatment: race & culture,0.74,0.89,0.15
+27Q262,fair_race,Fair treatment: race & culture,0.79,0.83,0.04
+28Q167,fair_race,Fair treatment: race & culture,0.8,0.93,0.13
+29Q248,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+29Q283,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+29Q355,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+30Q141,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+30Q429,fair_race,Fair treatment: race & culture,0.86,0.89,0.03
+32K549,fair_race,Fair treatment: race & culture,0.77,0.93,0.16
+84M263,fair_race,Fair treatment: race & culture,0.88,0.96,0.08
+84M705,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+84X623,fair_race,Fair treatment: race & culture,0.84,0.92,0.08
+02M167,fair_race,Fair treatment: race & culture,0.89,0.92,0.03
+06M211,fair_race,Fair treatment: race & culture,0.7,1.0,0.3
+07X670,fair_race,Fair treatment: race & culture,0.66,1.0,0.34
+09X232,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+09X297,fair_race,Fair treatment: race & culture,0.79,0.94,0.15
+09X339,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+09X413,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+10X244,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+11X144,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+11X326,fair_race,Fair treatment: race & culture,0.77,0.92,0.15
+12X190,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+12X511,fair_race,Fair treatment: race & culture,0.83,0.96,0.13
+13K265,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+13K313,fair_race,Fair treatment: race & culture,0.82,0.82,0.0
+13K483,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+13K674,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+17K543,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+18K763,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+19K953,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+20K223,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+20K227,fair_race,Fair treatment: race & culture,0.77,0.96,0.19
+21K238,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+21K288,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+24Q061,fair_race,Fair treatment: race & culture,0.8,0.97,0.17
+24Q125,fair_race,Fair treatment: race & culture,0.79,0.95,0.16
+25Q250,fair_race,Fair treatment: race & culture,0.76,0.96,0.2
+26Q158,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+27Q202,fair_race,Fair treatment: race & culture,0.85,0.99,0.14
+29Q295,fair_race,Fair treatment: race & culture,0.78,0.97,0.19
+31R002,fair_race,Fair treatment: race & culture,0.81,0.95,0.14
+75Q023,fair_race,Fair treatment: race & culture,0.88,0.95,0.07
+75Q256,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+84K693,fair_race,Fair treatment: race & culture,0.75,0.74,-0.01
+84Q414,fair_race,Fair treatment: race & culture,0.7,0.88,0.18
+84X309,fair_race,Fair treatment: race & culture,0.83,0.88,0.05
+84X581,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+84X592,fair_race,Fair treatment: race & culture,0.7,1.0,0.3
+02M225,fair_race,Fair treatment: race & culture,0.97,1.0,0.03
+02M297,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+05M304,fair_race,Fair treatment: race & culture,0.69,0.93,0.24
+07X522,fair_race,Fair treatment: race & culture,0.77,0.97,0.2
+08X337,fair_race,Fair treatment: race & culture,0.77,0.97,0.2
+08X376,fair_race,Fair treatment: race & culture,0.75,0.97,0.22
+09X231,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+09X543,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+10X342,fair_race,Fair treatment: race & culture,0.77,0.93,0.16
+11X089,fair_race,Fair treatment: race & culture,0.83,0.99,0.16
+12X214,fair_race,Fair treatment: race & culture,0.69,0.96,0.27
+12X248,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+12X478,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+13K412,fair_race,Fair treatment: race & culture,0.82,0.95,0.13
+15K839,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+17K745,fair_race,Fair treatment: race & culture,0.78,0.94,0.16
+22K014,fair_race,Fair treatment: race & culture,0.73,0.95,0.22
+27Q309,fair_race,Fair treatment: race & culture,0.73,0.88,0.15
+28Q358,fair_race,Fair treatment: race & culture,0.71,1.0,0.29
+28Q690,fair_race,Fair treatment: race & culture,0.73,0.87,0.14
+30Q450,fair_race,Fair treatment: race & culture,0.77,0.87,0.1
+84M100,fair_race,Fair treatment: race & culture,0.88,0.91,0.03
+84M478,fair_race,Fair treatment: race & culture,0.83,0.93,0.1
+84X185,fair_race,Fair treatment: race & culture,0.87,0.94,0.07
+84X482,fair_race,Fair treatment: race & culture,0.74,0.94,0.2
+84X613,fair_race,Fair treatment: race & culture,0.91,1.0,0.09
+03M415,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+04M057,fair_race,Fair treatment: race & culture,0.8,0.95,0.15
+06M052,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+07X600,fair_race,Fair treatment: race & culture,0.79,0.94,0.15
+08X301,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+09X128,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+11X270,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+12X217,fair_race,Fair treatment: race & culture,0.71,0.8,0.09
+12X267,fair_race,Fair treatment: race & culture,0.76,0.98,0.22
+12X383,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+13K113,fair_race,Fair treatment: race & culture,0.7,1.0,0.3
+15K136,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+16K308,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+17K546,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+18K567,fair_race,Fair treatment: race & culture,0.8,0.94,0.14
+19K502,fair_race,Fair treatment: race & culture,0.76,0.96,0.2
+20K220,fair_race,Fair treatment: race & culture,0.8,0.99,0.19
+22K206,fair_race,Fair treatment: race & culture,0.79,0.96,0.17
+22K234,fair_race,Fair treatment: race & culture,0.77,0.99,0.22
+23K392,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+23K493,fair_race,Fair treatment: race & culture,0.76,0.97,0.21
+25Q025,fair_race,Fair treatment: race & culture,0.85,0.83,-0.02
+25Q164,fair_race,Fair treatment: race & culture,0.88,0.94,0.06
+26Q435,fair_race,Fair treatment: race & culture,0.77,0.94,0.17
+27Q124,fair_race,Fair treatment: race & culture,0.81,0.94,0.13
+27Q282,fair_race,Fair treatment: race & culture,0.81,0.95,0.14
+84K406,fair_race,Fair treatment: race & culture,0.86,0.89,0.03
+84M341,fair_race,Fair treatment: race & culture,0.75,0.94,0.19
+84R070,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+02M520,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+03M149,fair_race,Fair treatment: race & culture,0.76,0.84,0.08
+03M492,fair_race,Fair treatment: race & culture,0.78,0.94,0.16
+08X282,fair_race,Fair treatment: race & culture,0.62,0.93,0.31
+09X022,fair_race,Fair treatment: race & culture,0.78,0.97,0.19
+09X323,fair_race,Fair treatment: race & culture,0.79,0.91,0.12
+09X593,fair_race,Fair treatment: race & culture,0.71,0.89,0.18
+10X037,fair_race,Fair treatment: race & culture,0.8,0.97,0.17
+10X351,fair_race,Fair treatment: race & culture,0.67,1.0,0.33
+10X390,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+15K447,fair_race,Fair treatment: race & culture,0.88,0.84,-0.04
+19K218,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+19K662,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+20K192,fair_race,Fair treatment: race & culture,0.84,0.98,0.14
+23K184,fair_race,Fair treatment: race & culture,0.77,0.95,0.18
+25Q237,fair_race,Fair treatment: race & culture,0.79,0.96,0.17
+26Q566,fair_race,Fair treatment: race & culture,0.78,0.88,0.1
+29Q208,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+29Q243,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+31R861,fair_race,Fair treatment: race & culture,0.79,0.93,0.14
+32K347,fair_race,Fair treatment: race & culture,0.74,0.95,0.21
+84K803,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+84M389,fair_race,Fair treatment: race & culture,0.94,1.0,0.06
+84M430,fair_race,Fair treatment: race & culture,0.87,0.96,0.09
+84X177,fair_race,Fair treatment: race & culture,0.5,0.93,0.43
+84X208,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+84X461,fair_race,Fair treatment: race & culture,0.78,0.91,0.13
+84X586,fair_race,Fair treatment: race & culture,0.83,0.96,0.13
+01M839,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+04M096,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+04M206,fair_race,Fair treatment: race & culture,0.83,0.94,0.11
+08X562,fair_race,Fair treatment: race & culture,0.72,0.96,0.24
+09X525,fair_race,Fair treatment: race & culture,0.7,1.0,0.3
+10X565,fair_race,Fair treatment: race & culture,0.75,0.97,0.22
+11X455,fair_race,Fair treatment: race & culture,0.8,0.9,0.1
+12X271,fair_race,Fair treatment: race & culture,0.78,0.96,0.18
+13K594,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+13K670,fair_race,Fair treatment: race & culture,0.81,0.94,0.13
+13K691,fair_race,Fair treatment: race & culture,0.85,0.96,0.11
+14K586,fair_race,Fair treatment: race & culture,0.83,0.93,0.1
+15K519,fair_race,Fair treatment: race & culture,0.74,0.83,0.09
+17K189,fair_race,Fair treatment: race & culture,0.84,1.0,0.16
+18K673,fair_race,Fair treatment: race & culture,0.71,1.0,0.29
+19K615,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+21K225,fair_race,Fair treatment: race & culture,0.65,0.96,0.31
+21K226,fair_race,Fair treatment: race & culture,0.8,0.96,0.16
+21K690,fair_race,Fair treatment: race & culture,0.73,0.91,0.18
+24Q419,fair_race,Fair treatment: race & culture,0.77,0.87,0.1
+25Q219,fair_race,Fair treatment: race & culture,0.87,0.88,0.01
+25Q379,fair_race,Fair treatment: race & culture,0.74,0.86,0.12
+26Q266,fair_race,Fair treatment: race & culture,0.77,0.95,0.18
+27Q210,fair_race,Fair treatment: race & culture,0.78,0.95,0.17
+32K545,fair_race,Fair treatment: race & culture,0.71,0.95,0.24
+84Q387,fair_race,Fair treatment: race & culture,0.77,0.98,0.21
+08X467,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+09X219,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+09X313,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+11X544,fair_race,Fair treatment: race & culture,0.88,0.95,0.07
+11X566,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+12X129,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+12X286,fair_race,Fair treatment: race & culture,0.79,0.96,0.17
+18K581,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+23K697,fair_race,Fair treatment: race & culture,0.72,0.89,0.17
+28Q008,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+29Q259,fair_race,Fair treatment: race & culture,0.83,0.94,0.11
+29Q265,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+31R051,fair_race,Fair treatment: race & culture,0.78,0.99,0.21
+75M035,fair_race,Fair treatment: race & culture,0.8,0.92,0.12
+84M295,fair_race,Fair treatment: race & culture,0.74,0.94,0.2
+84X488,fair_race,Fair treatment: race & culture,0.79,0.97,0.18
+04M007,fair_race,Fair treatment: race & culture,0.75,0.95,0.2
+06M173,fair_race,Fair treatment: race & culture,0.67,0.97,0.3
+06M322,fair_race,Fair treatment: race & culture,0.74,0.95,0.21
+10X391,fair_race,Fair treatment: race & culture,0.72,0.98,0.26
+19K907,fair_race,Fair treatment: race & culture,0.69,1.0,0.31
+27Q114,fair_race,Fair treatment: race & culture,0.78,0.98,0.2
+29Q109,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+29Q498,fair_race,Fair treatment: race & culture,0.78,0.95,0.17
+30Q126,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+31R027,fair_race,Fair treatment: race & culture,0.8,0.97,0.17
+84K724,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+84K738,fair_race,Fair treatment: race & culture,0.79,0.94,0.15
+84K928,fair_race,Fair treatment: race & culture,0.94,0.79,-0.15
+84X394,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+02M296,fair_race,Fair treatment: race & culture,0.6,0.8,0.2
+02M347,fair_race,Fair treatment: race & culture,0.85,0.92,0.07
+04M072,fair_race,Fair treatment: race & culture,0.76,0.91,0.15
+05M123,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+06M319,fair_race,Fair treatment: race & culture,0.87,1.0,0.13
+07X029,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+21K468,fair_race,Fair treatment: race & culture,0.76,0.96,0.2
+22K278,fair_race,Fair treatment: race & culture,0.76,0.89,0.13
+22K381,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+29Q268,fair_race,Fair treatment: race & culture,0.78,0.97,0.19
+32K383,fair_race,Fair treatment: race & culture,0.83,0.88,0.05
+84M483,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+03M421,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+04M372,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+05M499,fair_race,Fair treatment: race & culture,0.76,0.91,0.15
+06M209,fair_race,Fair treatment: race & culture,0.83,1.0,0.17
+10X279,fair_race,Fair treatment: race & culture,0.87,0.98,0.11
+12X318,fair_race,Fair treatment: race & culture,0.73,0.94,0.21
+17K539,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+18K563,fair_race,Fair treatment: race & culture,0.69,0.95,0.26
+21K209,fair_race,Fair treatment: race & culture,0.71,1.0,0.29
+23K178,fair_race,Fair treatment: race & culture,0.7,0.95,0.25
+25Q200,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+27Q226,fair_race,Fair treatment: race & culture,0.79,0.97,0.18
+28Q190,fair_race,Fair treatment: race & culture,0.84,0.91,0.07
+29Q116,fair_race,Fair treatment: race & culture,0.76,0.95,0.19
+29Q270,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+29Q327,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+84Q304,fair_race,Fair treatment: race & culture,0.78,0.87,0.09
+84Q320,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+08X448,fair_race,Fair treatment: race & culture,0.74,0.96,0.22
+09X644,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+13K915,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+16K688,fair_race,Fair treatment: race & culture,0.69,0.94,0.25
+22K109,fair_race,Fair treatment: race & culture,0.87,0.91,0.04
+26Q178,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+27Q400,fair_race,Fair treatment: race & culture,0.74,0.89,0.15
+31R028,fair_race,Fair treatment: race & culture,0.77,1.0,0.23
+31R063,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+84K937,fair_race,Fair treatment: race & culture,0.83,0.97,0.14
+84M350,fair_race,Fair treatment: race & culture,0.72,1.0,0.28
+84X407,fair_race,Fair treatment: race & culture,0.8,0.97,0.17
+84X614,fair_race,Fair treatment: race & culture,0.86,0.9,0.04
+04M377,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+08X269,fair_race,Fair treatment: race & culture,0.76,0.98,0.22
+09X117,fair_race,Fair treatment: race & culture,0.65,1.0,0.35
+10X331,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+10X524,fair_race,Fair treatment: race & culture,0.7,0.87,0.17
+13K419,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+16K455,fair_race,Fair treatment: race & culture,0.77,0.95,0.18
+19K678,fair_race,Fair treatment: race & culture,0.75,0.94,0.19
+27Q333,fair_race,Fair treatment: race & culture,0.67,0.97,0.3
+27Q351,fair_race,Fair treatment: race & culture,0.77,0.96,0.19
+28Q332,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+31R049,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+84K879,fair_race,Fair treatment: race & culture,0.86,0.93,0.07
+05M157,fair_race,Fair treatment: race & culture,0.62,0.94,0.32
+07X031,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+07X259,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+10X118,fair_race,Fair treatment: race & culture,0.76,0.95,0.19
+10X315,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+19K292,fair_race,Fair treatment: race & culture,0.67,1.0,0.33
+29Q192,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+84K744,fair_race,Fair treatment: race & culture,0.77,0.92,0.15
+84K746,fair_race,Fair treatment: race & culture,0.72,0.95,0.23
+84M204,fair_race,Fair treatment: race & culture,0.58,1.0,0.42
+84X649,fair_race,Fair treatment: race & culture,0.76,0.86,0.1
+08X367,fair_race,Fair treatment: race & culture,0.75,0.92,0.17
+18K961,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+27Q043,fair_race,Fair treatment: race & culture,0.72,0.83,0.11
+29Q238,fair_race,Fair treatment: race & culture,0.67,0.96,0.29
+75Q075,fair_race,Fair treatment: race & culture,0.66,0.93,0.27
+84K956,fair_race,Fair treatment: race & culture,0.69,0.71,0.02
+84M433,fair_race,Fair treatment: race & culture,0.7,0.88,0.18
+84Q388,fair_race,Fair treatment: race & culture,0.63,1.0,0.37
+84R067,fair_race,Fair treatment: race & culture,0.79,0.95,0.16
+84X585,fair_race,Fair treatment: race & culture,0.7,0.98,0.28
+10X243,fair_race,Fair treatment: race & culture,0.72,0.98,0.26
+19K660,fair_race,Fair treatment: race & culture,0.79,0.93,0.14
+22K240,fair_race,Fair treatment: race & culture,0.71,0.91,0.2
+84K702,fair_race,Fair treatment: race & culture,0.89,1.0,0.11
+84K911,fair_race,Fair treatment: race & culture,0.89,0.7,-0.19
+84M708,fair_race,Fair treatment: race & culture,0.5,0.94,0.44
+84Q340,fair_race,Fair treatment: race & culture,0.74,0.97,0.23
+84X606,fair_race,Fair treatment: race & culture,0.85,1.0,0.15
+05M369,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+08X375,fair_race,Fair treatment: race & culture,0.75,0.94,0.19
+09X215,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+17K181,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+17K246,fair_race,Fair treatment: race & culture,0.75,0.93,0.18
+18K066,fair_race,Fair treatment: race & culture,0.75,0.89,0.14
+18K068,fair_race,Fair treatment: race & culture,0.68,1.0,0.32
+19K404,fair_race,Fair treatment: race & culture,0.82,0.97,0.15
+19K422,fair_race,Fair treatment: race & culture,0.73,0.91,0.18
+23K518,fair_race,Fair treatment: race & culture,0.77,0.7,-0.07
+27Q183,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+27Q318,fair_race,Fair treatment: race & culture,0.79,1.0,0.21
+84K742,fair_race,Fair treatment: race & culture,0.82,0.89,0.07
+84X615,fair_race,Fair treatment: race & culture,0.79,0.87,0.08
+08X123,fair_race,Fair treatment: race & culture,0.77,0.91,0.14
+17K590,fair_race,Fair treatment: race & culture,0.81,1.0,0.19
+17K722,fair_race,Fair treatment: race & culture,0.8,0.93,0.13
+18K366,fair_race,Fair treatment: race & culture,0.77,0.94,0.17
+23K522,fair_race,Fair treatment: race & culture,0.71,1.0,0.29
+29Q138,fair_race,Fair treatment: race & culture,0.73,1.0,0.27
+84M861,fair_race,Fair treatment: race & culture,0.82,1.0,0.18
+84X538,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+11X180,fair_race,Fair treatment: race & culture,0.76,0.96,0.2
+15K462,fair_race,Fair treatment: race & culture,0.74,0.9,0.16
+17K061,fair_race,Fair treatment: race & culture,0.72,0.91,0.19
+19K409,fair_race,Fair treatment: race & culture,0.75,0.97,0.22
+23K668,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+27Q042,fair_race,Fair treatment: race & culture,0.79,0.96,0.17
+84Q342,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+11X370,fair_race,Fair treatment: race & culture,0.76,1.0,0.24
+31R061,fair_race,Fair treatment: race & culture,0.75,0.92,0.17
+84K785,fair_race,Fair treatment: race & culture,0.88,1.0,0.12
+04M964,fair_race,Fair treatment: race & culture,0.82,0.94,0.12
+07X343,fair_race,Fair treatment: race & culture,0.9,1.0,0.1
+11X355,fair_race,Fair treatment: race & culture,0.75,1.0,0.25
+18K285,fair_race,Fair treatment: race & culture,0.8,1.0,0.2
+84K379,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+84Q372,fair_race,Fair treatment: race & culture,0.75,0.96,0.21
+28Q072,fair_race,Fair treatment: race & culture,0.71,0.88,0.17
+29Q059,fair_race,Fair treatment: race & culture,0.78,1.0,0.22
+84M085,fair_race,Fair treatment: race & culture,0.93,1.0,0.07
+84X492,fair_race,Fair treatment: race & culture,0.64,0.97,0.33
+20K030,fair_race,Fair treatment: race & culture,0.8,0.97,0.17
+27Q105,fair_race,Fair treatment: race & culture,0.71,0.98,0.27
+29Q147,fair_race,Fair treatment: race & culture,0.81,0.96,0.15
+84K769,fair_race,Fair treatment: race & culture,0.86,1.0,0.14
+84Q704,fair_race,Fair treatment: race & culture,0.82,0.96,0.14
+84X703,fair_race,Fair treatment: race & culture,0.82,0.98,0.16
+10X254,fair_race,Fair treatment: race & culture,0.7,1.0,0.3
+12X273,fair_race,Fair treatment: race & culture,0.66,1.0,0.34
+23K671,fair_race,Fair treatment: race & culture,0.74,1.0,0.26
+30Q111,fair_race,Fair treatment: race & culture,0.73,0.86,0.13
+17K600,fair_race,Fair treatment: race & culture,0.79,0.88,0.09
+29Q356,fair_race,Fair treatment: race & culture,0.73,0.9,0.17
+84M338,fair_race,Fair treatment: race & culture,0.84,0.95,0.11
+84M481,fair_race,Fair treatment: race & culture,0.64,0.94,0.3
+84X627,fair_race,Fair treatment: race & culture,0.8,0.91,0.11
+84X589,fair_race,Fair treatment: race & culture,0.72,0.94,0.22
+84X630,fair_race,Fair treatment: race & culture,0.65,1.0,0.35
+01M188,fair_gender,Fair treatment: gender and sexual orientation,1.0,1.0,0.0
+02M500,fair_gender,Fair treatment: gender and sexual orientation,1.0,1.0,0.0
+09X365,fair_gender,Fair treatment: gender and sexual orientation,1.0,1.0,0.0
+15K423,fair_gender,Fair treatment: gender and sexual orientation,0.97,1.0,0.03
+75K077,fair_gender,Fair treatment: gender and sexual orientation,0.99,1.0,0.01
+75R089,fair_gender,Fair treatment: gender and sexual orientation,1.0,1.0,0.0
+18K578,fair_gender,Fair treatment: gender and sexual orientation,0.99,1.0,0.01
+09X004,fair_gender,Fair treatment: gender and sexual orientation,0.99,1.0,0.01
+09X564,fair_gender,Fair treatment: gender and sexual orientation,0.96,1.0,0.04
+18K211,fair_gender,Fair treatment: gender and sexual orientation,0.98,1.0,0.02
+06M328,fair_gender,Fair treatment: gender and sexual orientation,0.97,1.0,0.03
+75X352,fair_gender,Fair treatment: gender and sexual orientation,1.0,0.99,-0.01
+75R373,fair_gender,Fair treatment: gender and sexual orientation,1.0,0.97,-0.03
+08X636,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+10X319,fair_gender,Fair treatment: gender and sexual orientation,0.99,0.94,-0.05
+75X010,fair_gender,Fair treatment: gender and sexual orientation,0.93,0.97,0.04
+75K053,fair_gender,Fair treatment: gender and sexual orientation,0.97,1.0,0.03
+17K394,fair_gender,Fair treatment: gender and sexual orientation,0.93,1.0,0.07
+84X496,fair_gender,Fair treatment: gender and sexual orientation,0.98,1.0,0.02
+84M388,fair_gender,Fair treatment: gender and sexual orientation,0.95,1.0,0.05
+14K157,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+16K035,fair_gender,Fair treatment: gender and sexual orientation,0.97,0.95,-0.02
+84R077,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+08X537,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+18K617,fair_gender,Fair treatment: gender and sexual orientation,0.94,1.0,0.06
+02M411,fair_gender,Fair treatment: gender and sexual orientation,0.94,1.0,0.06
+05M692,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.97,0.07
+06M423,fair_gender,Fair treatment: gender and sexual orientation,0.95,0.95,0.0
+11X265,fair_gender,Fair treatment: gender and sexual orientation,0.99,1.0,0.01
+24Q520,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.96,0.06
+31R605,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+01M448,fair_gender,Fair treatment: gender and sexual orientation,0.95,1.0,0.05
+02M475,fair_gender,Fair treatment: gender and sexual orientation,0.92,0.99,0.07
+04M310,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+13K430,fair_gender,Fair treatment: gender and sexual orientation,0.92,0.94,0.02
+17K352,fair_gender,Fair treatment: gender and sexual orientation,0.98,1.0,0.02
+75X186,fair_gender,Fair treatment: gender and sexual orientation,0.99,1.0,0.01
+15K463,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+15K684,fair_gender,Fair treatment: gender and sexual orientation,0.95,0.93,-0.02
+75K396,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+01M650,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+04M435,fair_gender,Fair treatment: gender and sexual orientation,0.92,0.99,0.07
+04M555,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+25Q525,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+02M418,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+25Q540,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+02M376,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.97,0.08
+09X350,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.93,0.12
+14K449,fair_gender,Fair treatment: gender and sexual orientation,0.95,1.0,0.05
+75M138,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.94,0.22
+75Q811,fair_gender,Fair treatment: gender and sexual orientation,0.93,0.99,0.06
+75Q993,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.91,0.09
+02M416,fair_gender,Fair treatment: gender and sexual orientation,0.94,1.0,0.06
+03M479,fair_gender,Fair treatment: gender and sexual orientation,0.88,0.93,0.05
+03M859,fair_gender,Fair treatment: gender and sexual orientation,0.97,1.0,0.03
+10X696,fair_gender,Fair treatment: gender and sexual orientation,0.97,1.0,0.03
+25Q241,fair_gender,Fair treatment: gender and sexual orientation,0.92,0.96,0.04
+75X188,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.98,0.12
+01M696,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.96,0.06
+02M394,fair_gender,Fair treatment: gender and sexual orientation,0.87,1.0,0.13
+02M412,fair_gender,Fair treatment: gender and sexual orientation,0.93,0.91,-0.02
+10X445,fair_gender,Fair treatment: gender and sexual orientation,0.93,0.96,0.03
+30Q300,fair_gender,Fair treatment: gender and sexual orientation,0.97,0.96,-0.01
+32K554,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+75K373,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.98,0.24
+84K362,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.94,0.05
+84K486,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+01M539,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+02M294,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+02M545,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+07X381,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+17K646,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+31R470,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+01M458,fair_gender,Fair treatment: gender and sexual orientation,0.93,1.0,0.07
+03M541,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+15K529,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+28Q687,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+30Q011,fair_gender,Fair treatment: gender and sexual orientation,0.94,0.98,0.04
+75Q177,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.98,0.14
+02M507,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+14K577,fair_gender,Fair treatment: gender and sexual orientation,0.91,0.97,0.06
+16K898,fair_gender,Fair treatment: gender and sexual orientation,0.95,1.0,0.05
+21K559,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+30Q501,fair_gender,Fair treatment: gender and sexual orientation,0.92,0.98,0.06
+75K753,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.99,0.14
+02M414,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+02M542,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+02M560,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.96,0.12
+03M243,fair_gender,Fair treatment: gender and sexual orientation,0.93,1.0,0.07
+03M256,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+14K454,fair_gender,Fair treatment: gender and sexual orientation,0.91,0.86,-0.05
+20K187,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+22K630,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+27Q297,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+28Q338,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+75K370,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.95,0.08
+75X012,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+02M392,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+02M575,fair_gender,Fair treatment: gender and sexual orientation,0.68,0.98,0.3
+02M630,fair_gender,Fair treatment: gender and sexual orientation,0.91,0.96,0.05
+03M485,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.99,0.09
+21K095,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.99,0.14
+24Q293,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.95,0.16
+03M334,fair_gender,Fair treatment: gender and sexual orientation,0.93,0.95,0.02
+07X557,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+12X446,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.92,0.09
+14K318,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.99,0.09
+24Q744,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+75K231,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.97,0.07
+75Q752,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.93,0.1
+84K536,fair_gender,Fair treatment: gender and sexual orientation,0.95,1.0,0.05
+02M442,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+08X377,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+10X437,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+28Q620,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.87,0.02
+30Q472,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+75Q277,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.96,0.16
+84M424,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.94,0.09
+02M580,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.9,0.09
+07X359,fair_gender,Fair treatment: gender and sexual orientation,0.96,1.0,0.04
+07X427,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+22K405,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.95,0.06
+31R047,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+75M721,fair_gender,Fair treatment: gender and sexual orientation,0.93,0.81,-0.12
+75X017,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.93,0.16
+03M258,fair_gender,Fair treatment: gender and sexual orientation,0.93,1.0,0.07
+06M311,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+21K572,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.95,0.12
+24Q296,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.95,0.1
+24Q600,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+27Q047,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.96,0.21
+31R064,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+01M184,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+02M288,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.97,0.11
+02M550,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.96,0.29
+02M565,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+21K728,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+24Q087,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+24Q610,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.96,0.15
+28Q328,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.96,0.14
+28Q440,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.98,0.11
+30Q580,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+75Q721,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.98,0.19
+02M047,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+02M177,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+02M260,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+02M400,fair_gender,Fair treatment: gender and sexual orientation,0.87,1.0,0.13
+04M495,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.94,0.05
+09X260,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.97,0.11
+10X397,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.93,0.19
+10X442,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.97,0.1
+13K963,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+15K448,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+15K698,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+24Q299,fair_gender,Fair treatment: gender and sexual orientation,0.93,1.0,0.07
+75K811,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+75M811,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.98,0.14
+02M282,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.98,0.08
+02M896,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+10X308,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+25Q294,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.95,0.08
+31R034,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.99,0.25
+02M255,fair_gender,Fair treatment: gender and sexual orientation,0.92,0.96,0.04
+02M316,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.9,0.1
+02M459,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+08X452,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+12X641,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+15K429,fair_gender,Fair treatment: gender and sexual orientation,0.91,0.96,0.05
+19K089,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+20K163,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.93,0.04
+24Q550,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+01M292,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.96,0.11
+02M374,fair_gender,Fair treatment: gender and sexual orientation,0.88,0.97,0.09
+02M425,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+02M531,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+02M605,fair_gender,Fair treatment: gender and sexual orientation,0.94,1.0,0.06
+06M528,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.95,0.08
+09X229,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+14K474,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+19K659,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.94,0.13
+24Q113,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.96,0.09
+26Q430,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.97,0.1
+75X168,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.99,0.18
+01M515,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.98,0.2
+02M397,fair_gender,Fair treatment: gender and sexual orientation,0.91,0.91,0.0
+02M420,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.9,0.08
+02M551,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+06M187,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.96,0.13
+06M467,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+12X479,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+15K442,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.98,0.15
+21K121,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.95,0.12
+24Q264,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.96,0.21
+30Q258,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.93,0.14
+30Q301,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+75K369,fair_gender,Fair treatment: gender and sexual orientation,0.87,1.0,0.13
+03M247,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.88,0.05
+06M324,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+06M463,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+06M552,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+07X298,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+07X334,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.91,0.14
+07X495,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.97,0.1
+08X312,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+13K439,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+19K171,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.96,0.15
+23K643,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+23K647,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.85,0.05
+24Q560,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+26Q074,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+27Q323,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+30Q122,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.97,0.08
+31R007,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.96,0.14
+75Q009,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.98,0.22
+84X486,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.95,0.26
+01M450,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+02M413,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.95,0.05
+02M533,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.98,0.14
+03M054,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+03M417,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+06M346,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+10X213,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+12X251,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+14K558,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+15K667,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.91,0.09
+20K490,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.97,0.11
+24Q058,fair_gender,Fair treatment: gender and sexual orientation,0.88,0.96,0.08
+24Q236,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+27Q324,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.94,0.14
+27Q650,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.87,0.06
+31R600,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.92,0.07
+32K562,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+84X395,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.97,0.17
+02M289,fair_gender,Fair treatment: gender and sexual orientation,0.87,1.0,0.13
+02M519,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+02M529,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+05M148,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+05M285,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+07X527,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+07X625,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.88,0.11
+08X131,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.97,0.12
+10X434,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+10X477,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.97,0.18
+13K595,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.85,0.07
+15K443,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+18K629,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+24Q455,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.95,0.13
+24Q530,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.93,0.06
+25Q263,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+27Q302,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.97,0.16
+31R075,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+31R455,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.97,0.14
+84X471,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+84X597,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.98,0.11
+02M408,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+02M543,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+04M505,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+05M286,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+06M223,fair_gender,Fair treatment: gender and sexual orientation,0.91,0.93,0.02
+09X303,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+12X480,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+14K685,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+17K408,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.91,0.1
+20K505,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.94,0.13
+27Q308,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+30Q417,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+30Q575,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.84,0.07
+75M226,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.97,0.13
+75X721,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+84K970,fair_gender,Fair treatment: gender and sexual orientation,0.93,1.0,0.07
+84X393,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.9,0.07
+84X553,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+84X611,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.94,0.11
+02M313,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+02M437,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.85,0.12
+02M438,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+03M245,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+03M610,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+06M210,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.92,0.1
+06M368,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.96,0.17
+09X517,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+10X546,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.96,0.18
+11X288,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+12X550,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.97,0.18
+16K267,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+17K382,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.91,0.13
+21K337,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+21K344,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.97,0.17
+28Q680,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.82,0.06
+30Q502,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.97,0.19
+30Q555,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.91,0.16
+84K758,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+84Q083,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+84X489,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+07X379,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+09X327,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.79,-0.04
+10X284,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+17K354,fair_gender,Fair treatment: gender and sexual orientation,0.87,1.0,0.13
+19K618,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.96,0.11
+20K609,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.97,0.2
+24Q311,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.98,0.22
+25Q281,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.93,0.08
+30Q010,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.98,0.21
+84Q321,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.98,0.14
+02M432,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+02M615,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.96,0.1
+09X403,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+10X549,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+11X083,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.99,0.21
+19K583,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+21K239,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.99,0.13
+21K348,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.73,0.02
+22K555,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+24Q049,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+25Q252,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+27Q232,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+30Q078,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+30Q235,fair_gender,Fair treatment: gender and sexual orientation,0.67,1.0,0.33
+32K162,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+75K771,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.97,0.14
+01M378,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+02M139,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+02M280,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.92,0.06
+06M293,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+06M540,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.96,0.19
+07X223,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+09X227,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+10X228,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+10X374,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.95,0.2
+11X108,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+11X508,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+15K656,fair_gender,Fair treatment: gender and sexual orientation,0.87,1.0,0.13
+19K965,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.9,0.03
+20K445,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.91,0.09
+20K936,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.98,0.14
+21K525,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.96,0.1
+22K207,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.98,0.15
+24Q102,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+25Q240,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.97,0.19
+26Q495,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.96,0.13
+28Q350,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+28Q686,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+29Q313,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+30Q291,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.97,0.08
+32K349,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+75K036,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+84K417,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.81,0.11
+84X539,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.94,0.09
+02M114,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+02M276,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+02M303,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.97,0.2
+02M449,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.97,0.2
+06M462,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.96,0.17
+08X320,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+09X324,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+10X353,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.98,0.15
+11X509,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.96,0.23
+11X542,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+13K492,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+14K071,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+14K488,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.97,0.12
+19K663,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.93,0.14
+20K180,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+20K407,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+31R440,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+31R460,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.92,0.12
+32K556,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+75M094,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.96,0.24
+84X398,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+84X610,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.84,0.11
+02M308,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+03M307,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.93,0.19
+06M143,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+06M348,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.95,0.1
+08X424,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.96,0.22
+08X561,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+12X682,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+14K610,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+15K676,fair_gender,Fair treatment: gender and sexual orientation,0.93,0.86,-0.07
+19K764,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.95,0.2
+20K229,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.98,0.15
+20K485,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.99,0.19
+21K410,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.96,0.15
+22K535,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.9,0.06
+22K890,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+24Q485,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+24Q585,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.97,0.12
+25Q670,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.92,0.15
+26Q067,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+27Q207,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+27Q314,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.96,0.15
+28Q287,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.75,0.01
+28Q505,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.97,0.19
+30Q204,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.98,0.2
+30Q227,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.97,0.14
+30Q445,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.96,0.2
+31R026,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+32K168,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+75X723,fair_gender,Fair treatment: gender and sexual orientation,0.64,1.0,0.36
+84M707,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+84Q380,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.98,0.19
+84X429,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.98,0.26
+84X620,fair_gender,Fair treatment: gender and sexual orientation,0.88,0.92,0.04
+02M104,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.96,0.11
+02M312,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.98,0.11
+02M489,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.96,0.14
+02M534,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.85,0.02
+02M544,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+05M362,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.88,0.01
+08X432,fair_gender,Fair treatment: gender and sexual orientation,0.66,1.0,0.34
+08X530,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+11X249,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+11X418,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+14K084,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.99,0.14
+14K126,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.9,0.08
+15K497,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.98,0.12
+17K524,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.96,0.24
+20K259,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.97,0.13
+21K540,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.97,0.15
+22K425,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.98,0.2
+26Q172,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.95,0.11
+26Q415,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.93,0.11
+27Q475,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.94,0.17
+28Q284,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.97,0.12
+31R048,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.96,0.18
+31R445,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+84X491,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+84X629,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+01M332,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+02M131,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+02M305,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+02M600,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.96,0.12
+04M012,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+04M224,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+06M018,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+07X005,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+07X221,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.92,0.07
+07X473,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+10X206,fair_gender,Fair treatment: gender and sexual orientation,0.66,0.95,0.29
+13K266,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+17K138,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.89,0.09
+17K751,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+24Q077,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+25Q499,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.94,0.09
+28Q325,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+30Q145,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.95,0.18
+32K552,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.95,0.12
+84M202,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+84M284,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.91,0.15
+84X165,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.95,0.17
+02M419,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+02M427,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+02M655,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.97,0.16
+03M291,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.96,0.11
+05M161,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+06M278,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.96,0.17
+07X224,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+08X302,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+09X250,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+10X280,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+10X438,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.93,0.09
+10X439,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+11X105,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.99,0.19
+12X242,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.96,0.18
+12X341,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+13K605,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+14K050,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+14K478,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.94,0.17
+14K582,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.94,0.13
+15K051,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.9,0.03
+15K592,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+18K635,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+19K760,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+20K686,fair_gender,Fair treatment: gender and sexual orientation,0.87,0.96,0.09
+21K228,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.96,0.19
+22K611,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.91,0.14
+23K644,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+25Q189,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.98,0.17
+25Q425,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.99,0.23
+26Q216,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.95,0.12
+28Q310,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.97,0.2
+29Q492,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+84X202,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.97,0.18
+03M333,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+07X500,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+08X558,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.93,0.11
+09X252,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+09X361,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.98,0.14
+09X505,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+10X003,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+10X015,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.83,0.07
+14K561,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+16K765,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.91,0.21
+19K452,fair_gender,Fair treatment: gender and sexual orientation,0.64,1.0,0.36
+19K661,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+20K201,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.99,0.22
+21K096,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.94,0.17
+23K514,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.95,0.17
+24Q119,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.95,0.15
+24Q267,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.91,0.18
+27Q480,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.98,0.19
+28Q896,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+29Q326,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+30Q286,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.94,0.09
+32K403,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+75R025,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+01M034,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+02M399,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.93,0.17
+03M403,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.88,0.13
+04M108,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+07X548,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.91,0.15
+08X293,fair_gender,Fair treatment: gender and sexual orientation,0.87,1.0,0.13
+09X412,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+10X141,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+10X225,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.84,0.11
+11X514,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.89,0.1
+11X529,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.97,0.15
+12X388,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+13K301,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+16K498,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.93,0.24
+17K537,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+18K588,fair_gender,Fair treatment: gender and sexual orientation,0.64,1.0,0.36
+18K642,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+19K507,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.92,0.12
+21K303,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+21K620,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.98,0.26
+23K155,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.92,0.13
+24Q005,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.98,0.2
+24Q073,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+25Q194,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+27Q137,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.98,0.21
+29Q272,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+31R072,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.99,0.19
+75M169,fair_gender,Fair treatment: gender and sexual orientation,0.62,0.99,0.37
+84X255,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+84X345,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+84X387,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+01M140,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.88,0.02
+02M546,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.87,0.06
+03M402,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.95,0.19
+03M860,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+06M468,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+09X329,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.92,0.1
+10X264,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+10X440,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+11X275,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+11X513,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+13K616,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+15K088,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+18K566,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+18K576,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+18K633,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+19K654,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+20K062,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.92,0.17
+21K098,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+22K078,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.98,0.19
+24Q093,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.96,0.18
+26Q315,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.95,0.14
+27Q053,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+27Q146,fair_gender,Fair treatment: gender and sexual orientation,0.92,0.98,0.06
+32K384,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+84K360,fair_gender,Fair treatment: gender and sexual orientation,0.88,1.0,0.12
+84M353,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.95,0.2
+84Q298,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.93,0.1
+84Q359,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.98,0.23
+84Q428,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.94,0.17
+84X419,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+84X635,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.91,0.19
+08X071,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.97,0.18
+08X348,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.93,0.19
+08X371,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+09X568,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+10X363,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.96,0.21
+10X447,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.92,0.21
+11X019,fair_gender,Fair treatment: gender and sexual orientation,0.67,1.0,0.33
+11X181,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.96,0.18
+11X545,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+11X556,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+14K614,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+16K681,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+17K353,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+19K510,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.92,0.1
+19K639,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.96,0.19
+19K935,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+24Q128,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+25Q460,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.95,0.2
+27Q319,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.97,0.16
+28Q157,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.98,0.13
+28Q217,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.97,0.17
+31R085,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+32K045,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+84K037,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.96,0.17
+84K473,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+84K730,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+84X364,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+02M135,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+02M217,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.98,0.18
+02M393,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+03M862,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+04M680,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+05M046,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.95,0.12
+05M514,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+05M670,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.98,0.24
+08X101,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+08X405,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.98,0.16
+10X433,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+11X194,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.9,0.21
+11X299,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.96,0.17
+11X468,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.95,0.14
+12X521,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.91,0.2
+13K351,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+14K477,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.9,0.18
+15K464,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.95,0.14
+15K821,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.95,0.18
+17K002,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+17K548,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+18K637,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.97,0.23
+19K683,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.96,0.23
+21K099,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.98,0.27
+21K281,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.88,0.13
+25Q185,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+30Q367,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.96,0.15
+31R024,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.99,0.23
+31R450,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.97,0.13
+32K291,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.95,0.24
+84Q705,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.95,0.16
+84Q706,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.92,0.16
+84X346,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+84X389,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+84X612,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+02M126,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.96,0.15
+03M494,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+04M825,fair_gender,Fair treatment: gender and sexual orientation,0.68,1.0,0.32
+05M517,fair_gender,Fair treatment: gender and sexual orientation,0.92,1.0,0.08
+06M366,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.92,0.12
+07X551,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.94,0.11
+09X263,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.89,0.15
+09X454,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+09X594,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.92,0.16
+10X237,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+10X268,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+10X368,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.98,0.21
+11X290,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+13K527,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.93,0.13
+17K122,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.97,0.28
+17K547,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.92,0.06
+20K104,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.97,0.19
+23K664,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+25Q285,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+30Q127,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.97,0.25
+30Q230,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.86,0.07
+31R080,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+75K140,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.97,0.3
+75X754,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.96,0.17
+84K895,fair_gender,Fair treatment: gender and sexual orientation,0.56,1.0,0.44
+84X460,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.86,0.12
+02M298,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.97,0.16
+02M422,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.97,0.22
+09X218,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.93,0.15
+09X241,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.92,0.14
+11X127,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.98,0.23
+12X316,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+27Q260,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+27Q262,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.93,0.18
+28Q167,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.93,0.16
+29Q248,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+29Q283,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+29Q355,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+30Q141,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+30Q429,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.89,0.07
+32K549,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+84M263,fair_gender,Fair treatment: gender and sexual orientation,0.89,0.96,0.07
+84M705,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+84X623,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+02M167,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.95,0.11
+06M211,fair_gender,Fair treatment: gender and sexual orientation,0.59,1.0,0.41
+07X670,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+09X232,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+09X297,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.94,0.18
+09X339,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+09X413,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+10X244,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+11X144,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+11X326,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.92,0.18
+12X190,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.91,0.21
+12X511,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.92,0.11
+13K265,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.92,0.17
+13K313,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.8,0.05
+13K483,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+13K674,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.93,0.14
+17K543,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.96,0.14
+18K763,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.98,0.15
+19K953,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+20K223,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+20K227,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.97,0.22
+21K238,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+21K288,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+24Q061,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.98,0.24
+24Q125,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.98,0.22
+25Q250,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+26Q158,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+27Q202,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.99,0.18
+29Q295,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+31R002,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.96,0.19
+75Q023,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.95,0.09
+75Q256,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+84K693,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.7,0.0
+84Q414,fair_gender,Fair treatment: gender and sexual orientation,0.68,0.88,0.2
+84X309,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.93,0.13
+84X581,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.96,0.16
+84X592,fair_gender,Fair treatment: gender and sexual orientation,0.64,1.0,0.36
+02M225,fair_gender,Fair treatment: gender and sexual orientation,0.94,1.0,0.06
+02M297,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+05M304,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.83,0.09
+07X522,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.93,0.2
+08X337,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.97,0.25
+08X376,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.97,0.27
+09X231,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+09X543,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+10X342,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.89,0.12
+11X089,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.99,0.22
+12X214,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.98,0.31
+12X248,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+12X478,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+13K412,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.91,0.12
+15K839,fair_gender,Fair treatment: gender and sexual orientation,0.91,1.0,0.09
+17K745,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+22K014,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+27Q309,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.92,0.19
+28Q358,fair_gender,Fair treatment: gender and sexual orientation,0.68,1.0,0.32
+28Q690,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.89,0.18
+30Q450,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.9,0.15
+84M100,fair_gender,Fair treatment: gender and sexual orientation,0.83,0.87,0.04
+84M478,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.91,0.12
+84X185,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.94,0.09
+84X482,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.94,0.23
+84X613,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+03M415,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+04M057,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.98,0.22
+06M052,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+07X600,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.94,0.15
+08X301,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+09X128,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+11X270,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+12X217,fair_gender,Fair treatment: gender and sexual orientation,0.63,0.81,0.18
+12X267,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+12X383,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.97,0.23
+13K113,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.94,0.24
+15K136,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.97,0.27
+16K308,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+17K546,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+18K567,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+19K502,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+20K220,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+22K206,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.97,0.24
+22K234,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.99,0.24
+23K392,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+23K493,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+25Q025,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.93,0.12
+25Q164,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.9,0.05
+26Q435,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.94,0.21
+27Q124,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.98,0.21
+27Q282,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.84,0.05
+84K406,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.89,0.12
+84M341,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.97,0.28
+84R070,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+02M520,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+03M149,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.89,0.22
+03M492,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.97,0.22
+08X282,fair_gender,Fair treatment: gender and sexual orientation,0.62,0.93,0.31
+09X022,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.94,0.23
+09X323,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.91,0.16
+09X593,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.84,0.17
+10X037,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+10X351,fair_gender,Fair treatment: gender and sexual orientation,0.6,1.0,0.4
+10X390,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+15K447,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.94,0.09
+19K218,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+19K662,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.94,0.15
+20K192,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.97,0.23
+23K184,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+25Q237,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.96,0.18
+26Q566,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.92,0.16
+29Q208,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+29Q243,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.97,0.24
+31R861,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.86,0.14
+32K347,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.95,0.2
+84K803,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.94,0.21
+84M389,fair_gender,Fair treatment: gender and sexual orientation,0.86,1.0,0.14
+84M430,fair_gender,Fair treatment: gender and sexual orientation,0.84,0.96,0.12
+84X177,fair_gender,Fair treatment: gender and sexual orientation,0.53,0.93,0.4
+84X208,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.92,0.23
+84X461,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.97,0.26
+84X586,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.93,0.15
+01M839,fair_gender,Fair treatment: gender and sexual orientation,0.89,1.0,0.11
+04M096,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+04M206,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.98,0.23
+08X562,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.98,0.31
+09X525,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+10X565,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+11X455,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.91,0.13
+12X271,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+13K594,fair_gender,Fair treatment: gender and sexual orientation,0.9,1.0,0.1
+13K670,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.91,0.15
+13K691,fair_gender,Fair treatment: gender and sexual orientation,0.86,0.92,0.06
+14K586,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.96,0.16
+15K519,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.93,0.18
+17K189,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+18K673,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+19K615,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+21K225,fair_gender,Fair treatment: gender and sexual orientation,0.63,0.96,0.33
+21K226,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.97,0.25
+21K690,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.93,0.22
+24Q419,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.91,0.18
+25Q219,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.92,0.13
+25Q379,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.93,0.26
+26Q266,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.95,0.22
+27Q210,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.95,0.22
+32K545,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.95,0.25
+84Q387,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.95,0.22
+08X467,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+09X219,fair_gender,Fair treatment: gender and sexual orientation,0.68,1.0,0.32
+09X313,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+11X544,fair_gender,Fair treatment: gender and sexual orientation,0.85,0.95,0.1
+11X566,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+12X129,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+12X286,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.96,0.18
+18K581,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+23K697,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+28Q008,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.97,0.23
+29Q259,fair_gender,Fair treatment: gender and sexual orientation,0.79,0.96,0.17
+29Q265,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+31R051,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.99,0.24
+75M035,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.93,0.13
+84M295,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.96,0.27
+84X488,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.97,0.19
+04M007,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.98,0.22
+06M173,fair_gender,Fair treatment: gender and sexual orientation,0.63,1.0,0.37
+06M322,fair_gender,Fair treatment: gender and sexual orientation,0.68,1.0,0.32
+10X391,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+19K907,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+27Q114,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.98,0.31
+29Q109,fair_gender,Fair treatment: gender and sexual orientation,0.78,1.0,0.22
+29Q498,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.95,0.18
+30Q126,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+31R027,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.93,0.18
+84K724,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+84K738,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+84K928,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.92,0.02
+84X394,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+02M296,fair_gender,Fair treatment: gender and sexual orientation,0.58,0.9,0.32
+02M347,fair_gender,Fair treatment: gender and sexual orientation,0.82,1.0,0.18
+04M072,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.97,0.24
+05M123,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+06M319,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+07X029,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.96,0.22
+21K468,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.98,0.22
+22K278,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.91,0.18
+22K381,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+29Q268,fair_gender,Fair treatment: gender and sexual orientation,0.68,0.97,0.29
+32K383,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.94,0.14
+84M483,fair_gender,Fair treatment: gender and sexual orientation,0.66,1.0,0.34
+03M421,fair_gender,Fair treatment: gender and sexual orientation,0.85,1.0,0.15
+04M372,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.98,0.24
+05M499,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.89,0.19
+06M209,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+10X279,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+12X318,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.97,0.3
+17K539,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+18K563,fair_gender,Fair treatment: gender and sexual orientation,0.66,0.89,0.23
+21K209,fair_gender,Fair treatment: gender and sexual orientation,0.67,1.0,0.33
+23K178,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+25Q200,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+27Q226,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.97,0.22
+28Q190,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.94,0.16
+29Q116,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+29Q270,fair_gender,Fair treatment: gender and sexual orientation,0.8,1.0,0.2
+29Q327,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+84Q304,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.89,0.15
+84Q320,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.91,0.18
+08X448,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.82,0.12
+09X644,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+13K915,fair_gender,Fair treatment: gender and sexual orientation,0.84,1.0,0.16
+16K688,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+22K109,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.98,0.17
+26Q178,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+27Q400,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+31R028,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+31R063,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+84K937,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.94,0.16
+84M350,fair_gender,Fair treatment: gender and sexual orientation,0.65,0.97,0.32
+84X407,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.95,0.17
+84X614,fair_gender,Fair treatment: gender and sexual orientation,0.9,0.92,0.02
+04M377,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.94,0.2
+08X269,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.93,0.2
+09X117,fair_gender,Fair treatment: gender and sexual orientation,0.62,0.96,0.34
+10X331,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+10X524,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+13K419,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+16K455,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.9,0.13
+19K678,fair_gender,Fair treatment: gender and sexual orientation,0.66,1.0,0.34
+27Q333,fair_gender,Fair treatment: gender and sexual orientation,0.65,0.93,0.28
+27Q351,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+28Q332,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+31R049,fair_gender,Fair treatment: gender and sexual orientation,0.68,0.98,0.3
+84K879,fair_gender,Fair treatment: gender and sexual orientation,0.78,0.97,0.19
+05M157,fair_gender,Fair treatment: gender and sexual orientation,0.59,0.88,0.29
+07X031,fair_gender,Fair treatment: gender and sexual orientation,0.77,1.0,0.23
+07X259,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.96,0.2
+10X118,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.97,0.22
+10X315,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+19K292,fair_gender,Fair treatment: gender and sexual orientation,0.68,1.0,0.32
+29Q192,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+84K744,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.93,0.17
+84K746,fair_gender,Fair treatment: gender and sexual orientation,0.65,0.97,0.32
+84M204,fair_gender,Fair treatment: gender and sexual orientation,0.61,1.0,0.39
+84X649,fair_gender,Fair treatment: gender and sexual orientation,0.5,0.95,0.45
+08X367,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.91,0.21
+18K961,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+27Q043,fair_gender,Fair treatment: gender and sexual orientation,0.68,1.0,0.32
+29Q238,fair_gender,Fair treatment: gender and sexual orientation,0.64,0.98,0.34
+75Q075,fair_gender,Fair treatment: gender and sexual orientation,0.6,0.92,0.32
+84K956,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.67,-0.06
+84M433,fair_gender,Fair treatment: gender and sexual orientation,0.66,0.87,0.21
+84Q388,fair_gender,Fair treatment: gender and sexual orientation,0.55,1.0,0.45
+84R067,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.97,0.21
+84X585,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.98,0.28
+10X243,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.95,0.26
+19K660,fair_gender,Fair treatment: gender and sexual orientation,0.75,1.0,0.25
+22K240,fair_gender,Fair treatment: gender and sexual orientation,0.65,0.95,0.3
+84K702,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+84K911,fair_gender,Fair treatment: gender and sexual orientation,0.8,0.7,-0.1
+84M708,fair_gender,Fair treatment: gender and sexual orientation,0.67,0.88,0.21
+84Q340,fair_gender,Fair treatment: gender and sexual orientation,0.66,0.96,0.3
+84X606,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+05M369,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+08X375,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.94,0.22
+09X215,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+17K181,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+17K246,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.92,0.18
+18K066,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.85,0.14
+18K068,fair_gender,Fair treatment: gender and sexual orientation,0.59,1.0,0.41
+19K404,fair_gender,Fair treatment: gender and sexual orientation,0.76,1.0,0.24
+19K422,fair_gender,Fair treatment: gender and sexual orientation,0.66,0.9,0.24
+23K518,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.7,0.0
+27Q183,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.97,0.24
+27Q318,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+84K742,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.77,0.08
+84X615,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.84,0.08
+08X123,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.95,0.21
+17K590,fair_gender,Fair treatment: gender and sexual orientation,0.75,0.93,0.18
+17K722,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.92,0.19
+18K366,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.94,0.25
+23K522,fair_gender,Fair treatment: gender and sexual orientation,0.61,1.0,0.39
+29Q138,fair_gender,Fair treatment: gender and sexual orientation,0.69,1.0,0.31
+84M861,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+84X538,fair_gender,Fair treatment: gender and sexual orientation,0.79,1.0,0.21
+11X180,fair_gender,Fair treatment: gender and sexual orientation,0.69,0.94,0.25
+15K462,fair_gender,Fair treatment: gender and sexual orientation,0.71,1.0,0.29
+17K061,fair_gender,Fair treatment: gender and sexual orientation,0.65,0.82,0.17
+19K409,fair_gender,Fair treatment: gender and sexual orientation,0.7,0.93,0.23
+23K668,fair_gender,Fair treatment: gender and sexual orientation,0.81,1.0,0.19
+27Q042,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.92,0.18
+84Q342,fair_gender,Fair treatment: gender and sexual orientation,0.66,1.0,0.34
+11X370,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.93,0.19
+31R061,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.96,0.24
+84K785,fair_gender,Fair treatment: gender and sexual orientation,0.81,0.95,0.14
+04M964,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.88,0.12
+07X343,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+11X355,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+18K285,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.93,0.2
+84K379,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.94,0.2
+84Q372,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.94,0.21
+28Q072,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.94,0.21
+29Q059,fair_gender,Fair treatment: gender and sexual orientation,0.74,1.0,0.26
+84M085,fair_gender,Fair treatment: gender and sexual orientation,0.83,1.0,0.17
+84X492,fair_gender,Fair treatment: gender and sexual orientation,0.57,0.97,0.4
+20K030,fair_gender,Fair treatment: gender and sexual orientation,0.73,0.98,0.25
+27Q105,fair_gender,Fair treatment: gender and sexual orientation,0.63,1.0,0.37
+29Q147,fair_gender,Fair treatment: gender and sexual orientation,0.73,1.0,0.27
+84K769,fair_gender,Fair treatment: gender and sexual orientation,0.82,0.94,0.12
+84Q704,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.96,0.19
+84X703,fair_gender,Fair treatment: gender and sexual orientation,0.76,0.93,0.17
+10X254,fair_gender,Fair treatment: gender and sexual orientation,0.62,1.0,0.38
+12X273,fair_gender,Fair treatment: gender and sexual orientation,0.56,1.0,0.44
+23K671,fair_gender,Fair treatment: gender and sexual orientation,0.72,1.0,0.28
+30Q111,fair_gender,Fair treatment: gender and sexual orientation,0.71,0.89,0.18
+17K600,fair_gender,Fair treatment: gender and sexual orientation,0.77,0.88,0.11
+29Q356,fair_gender,Fair treatment: gender and sexual orientation,0.72,0.9,0.18
+84M338,fair_gender,Fair treatment: gender and sexual orientation,0.7,1.0,0.3
+84M481,fair_gender,Fair treatment: gender and sexual orientation,0.64,0.97,0.33
+84X627,fair_gender,Fair treatment: gender and sexual orientation,0.74,0.91,0.17
+84X589,fair_gender,Fair treatment: gender and sexual orientation,0.66,1.0,0.34
+84X630,fair_gender,Fair treatment: gender and sexual orientation,0.65,1.0,0.35
+01M188,bullying,Bullying is rare,1.0,0.92,-0.08
+02M500,bullying,Bullying is rare,1.0,1.0,0.0
+09X365,bullying,Bullying is rare,1.0,0.88,-0.12
+15K423,bullying,Bullying is rare,0.97,0.9,-0.07
+75K077,bullying,Bullying is rare,1.0,0.98,-0.02
+75R089,bullying,Bullying is rare,1.0,1.0,0.0
+18K578,bullying,Bullying is rare,1.0,0.9,-0.1
+09X004,bullying,Bullying is rare,1.0,0.93,-0.07
+09X564,bullying,Bullying is rare,0.97,0.72,-0.25
+18K211,bullying,Bullying is rare,0.97,0.81,-0.16
+06M328,bullying,Bullying is rare,0.97,0.88,-0.09
+75X352,bullying,Bullying is rare,1.0,0.85,-0.15
+75R373,bullying,Bullying is rare,0.94,0.93,-0.01
+08X636,bullying,Bullying is rare,0.98,0.79,-0.19
+10X319,bullying,Bullying is rare,1.0,0.88,-0.12
+75X010,bullying,Bullying is rare,1.0,0.95,-0.05
+75K053,bullying,Bullying is rare,0.95,0.92,-0.03
+17K394,bullying,Bullying is rare,0.99,0.86,-0.13
+84X496,bullying,Bullying is rare,0.97,0.93,-0.04
+84M388,bullying,Bullying is rare,0.96,0.83,-0.13
+14K157,bullying,Bullying is rare,0.95,0.91,-0.04
+16K035,bullying,Bullying is rare,0.94,0.7,-0.24
+84R077,bullying,Bullying is rare,0.98,0.79,-0.19
+08X537,bullying,Bullying is rare,0.95,0.91,-0.04
+18K617,bullying,Bullying is rare,0.97,0.46,-0.51
+02M411,bullying,Bullying is rare,0.96,0.76,-0.2
+05M692,bullying,Bullying is rare,0.94,0.94,0.0
+06M423,bullying,Bullying is rare,0.96,0.95,-0.01
+11X265,bullying,Bullying is rare,0.97,0.86,-0.11
+24Q520,bullying,Bullying is rare,0.96,0.85,-0.11
+31R605,bullying,Bullying is rare,0.95,0.74,-0.21
+01M448,bullying,Bullying is rare,0.93,0.75,-0.18
+02M475,bullying,Bullying is rare,0.95,0.77,-0.18
+04M310,bullying,Bullying is rare,1.0,0.92,-0.08
+13K430,bullying,Bullying is rare,0.94,0.64,-0.3
+17K352,bullying,Bullying is rare,0.96,0.88,-0.08
+75X186,bullying,Bullying is rare,0.95,0.92,-0.03
+15K463,bullying,Bullying is rare,0.89,0.88,-0.01
+15K684,bullying,Bullying is rare,0.94,0.78,-0.16
+75K396,bullying,Bullying is rare,0.87,0.96,0.09
+01M650,bullying,Bullying is rare,0.94,1.0,0.06
+04M435,bullying,Bullying is rare,0.93,0.94,0.01
+04M555,bullying,Bullying is rare,0.93,0.9,-0.03
+25Q525,bullying,Bullying is rare,0.95,0.76,-0.19
+02M418,bullying,Bullying is rare,0.93,0.81,-0.12
+25Q540,bullying,Bullying is rare,0.95,1.0,0.05
+02M376,bullying,Bullying is rare,0.91,1.0,0.09
+09X350,bullying,Bullying is rare,0.95,0.86,-0.09
+14K449,bullying,Bullying is rare,0.93,0.74,-0.19
+75M138,bullying,Bullying is rare,0.87,0.86,-0.01
+75Q811,bullying,Bullying is rare,0.93,0.95,0.02
+75Q993,bullying,Bullying is rare,0.83,0.88,0.05
+02M416,bullying,Bullying is rare,0.94,0.73,-0.21
+03M479,bullying,Bullying is rare,0.91,0.73,-0.18
+03M859,bullying,Bullying is rare,0.93,0.77,-0.16
+10X696,bullying,Bullying is rare,0.91,0.62,-0.29
+25Q241,bullying,Bullying is rare,0.92,0.85,-0.07
+75X188,bullying,Bullying is rare,0.9,0.89,-0.01
+01M696,bullying,Bullying is rare,0.87,0.83,-0.04
+02M394,bullying,Bullying is rare,0.88,0.88,0.0
+02M412,bullying,Bullying is rare,0.9,0.74,-0.16
+10X445,bullying,Bullying is rare,0.91,0.71,-0.2
+30Q300,bullying,Bullying is rare,0.96,0.81,-0.15
+32K554,bullying,Bullying is rare,0.91,0.89,-0.02
+75K373,bullying,Bullying is rare,0.83,0.59,-0.24
+84K362,bullying,Bullying is rare,0.89,0.61,-0.28
+84K486,bullying,Bullying is rare,0.92,0.38,-0.54
+01M539,bullying,Bullying is rare,0.9,0.71,-0.19
+02M294,bullying,Bullying is rare,0.9,0.84,-0.06
+02M545,bullying,Bullying is rare,0.94,0.92,-0.02
+07X381,bullying,Bullying is rare,0.92,0.6,-0.32
+17K646,bullying,Bullying is rare,0.9,1.0,0.1
+31R470,bullying,Bullying is rare,0.93,0.89,-0.04
+01M458,bullying,Bullying is rare,0.96,0.82,-0.14
+03M541,bullying,Bullying is rare,0.94,0.82,-0.12
+15K529,bullying,Bullying is rare,0.97,0.72,-0.25
+28Q687,bullying,Bullying is rare,0.93,0.86,-0.07
+30Q011,bullying,Bullying is rare,0.89,0.82,-0.07
+75Q177,bullying,Bullying is rare,0.93,0.93,0.0
+02M507,bullying,Bullying is rare,0.9,0.93,0.03
+14K577,bullying,Bullying is rare,0.89,0.76,-0.13
+16K898,bullying,Bullying is rare,0.9,0.73,-0.17
+21K559,bullying,Bullying is rare,0.96,0.8,-0.16
+30Q501,bullying,Bullying is rare,0.91,0.73,-0.18
+75K753,bullying,Bullying is rare,0.87,0.81,-0.06
+02M414,bullying,Bullying is rare,0.89,0.93,0.04
+02M542,bullying,Bullying is rare,0.9,0.87,-0.03
+02M560,bullying,Bullying is rare,0.88,0.78,-0.1
+03M243,bullying,Bullying is rare,0.87,0.94,0.07
+03M256,bullying,Bullying is rare,0.9,0.81,-0.09
+14K454,bullying,Bullying is rare,0.87,0.71,-0.16
+20K187,bullying,Bullying is rare,0.91,0.67,-0.24
+22K630,bullying,Bullying is rare,0.87,1.0,0.13
+27Q297,bullying,Bullying is rare,0.85,0.8,-0.05
+28Q338,bullying,Bullying is rare,0.97,1.0,0.03
+75K370,bullying,Bullying is rare,0.93,0.9,-0.03
+75X012,bullying,Bullying is rare,0.95,0.91,-0.04
+02M392,bullying,Bullying is rare,0.89,0.89,0.0
+02M575,bullying,Bullying is rare,0.89,0.88,-0.01
+02M630,bullying,Bullying is rare,0.88,0.65,-0.23
+03M485,bullying,Bullying is rare,0.88,0.62,-0.26
+21K095,bullying,Bullying is rare,0.88,0.81,-0.07
+24Q293,bullying,Bullying is rare,0.86,0.79,-0.07
+03M334,bullying,Bullying is rare,0.89,0.61,-0.28
+07X557,bullying,Bullying is rare,0.88,0.96,0.08
+12X446,bullying,Bullying is rare,0.88,0.81,-0.07
+14K318,bullying,Bullying is rare,0.89,0.81,-0.08
+24Q744,bullying,Bullying is rare,0.78,0.89,0.11
+75K231,bullying,Bullying is rare,0.84,0.9,0.06
+75Q752,bullying,Bullying is rare,0.79,0.47,-0.32
+84K536,bullying,Bullying is rare,0.89,0.91,0.02
+02M442,bullying,Bullying is rare,0.89,1.0,0.11
+08X377,bullying,Bullying is rare,0.94,0.88,-0.06
+10X437,bullying,Bullying is rare,0.88,0.82,-0.06
+28Q620,bullying,Bullying is rare,0.87,0.69,-0.18
+30Q472,bullying,Bullying is rare,0.88,0.88,0.0
+75Q277,bullying,Bullying is rare,0.8,0.84,0.04
+84M424,bullying,Bullying is rare,0.86,0.52,-0.34
+02M580,bullying,Bullying is rare,0.89,0.62,-0.27
+07X359,bullying,Bullying is rare,0.96,1.0,0.04
+07X427,bullying,Bullying is rare,0.89,0.76,-0.13
+22K405,bullying,Bullying is rare,0.86,0.79,-0.07
+31R047,bullying,Bullying is rare,0.88,0.83,-0.05
+75M721,bullying,Bullying is rare,0.75,0.39,-0.36
+75X017,bullying,Bullying is rare,0.77,0.75,-0.02
+03M258,bullying,Bullying is rare,0.82,0.83,0.01
+06M311,bullying,Bullying is rare,0.87,0.78,-0.09
+21K572,bullying,Bullying is rare,0.83,0.78,-0.05
+24Q296,bullying,Bullying is rare,0.89,0.81,-0.08
+24Q600,bullying,Bullying is rare,0.86,0.81,-0.05
+27Q047,bullying,Bullying is rare,0.8,0.93,0.13
+31R064,bullying,Bullying is rare,0.89,1.0,0.11
+01M184,bullying,Bullying is rare,0.84,0.65,-0.19
+02M288,bullying,Bullying is rare,0.8,0.4,-0.4
+02M550,bullying,Bullying is rare,0.87,0.88,0.01
+02M565,bullying,Bullying is rare,0.89,0.93,0.04
+21K728,bullying,Bullying is rare,0.87,1.0,0.13
+24Q087,bullying,Bullying is rare,0.86,0.84,-0.02
+24Q610,bullying,Bullying is rare,0.81,0.71,-0.1
+28Q328,bullying,Bullying is rare,0.87,0.86,-0.01
+28Q440,bullying,Bullying is rare,0.83,0.36,-0.47
+30Q580,bullying,Bullying is rare,0.82,0.75,-0.07
+75Q721,bullying,Bullying is rare,0.81,0.82,0.01
+02M047,bullying,Bullying is rare,0.88,0.67,-0.21
+02M177,bullying,Bullying is rare,0.86,0.93,0.07
+02M260,bullying,Bullying is rare,0.85,0.62,-0.23
+02M400,bullying,Bullying is rare,0.84,0.81,-0.03
+04M495,bullying,Bullying is rare,0.91,0.78,-0.13
+09X260,bullying,Bullying is rare,0.87,0.54,-0.33
+10X397,bullying,Bullying is rare,0.85,0.73,-0.12
+10X442,bullying,Bullying is rare,0.84,0.85,0.01
+13K963,bullying,Bullying is rare,0.84,0.84,0.0
+15K448,bullying,Bullying is rare,0.79,0.89,0.1
+15K698,bullying,Bullying is rare,0.87,0.58,-0.29
+24Q299,bullying,Bullying is rare,0.87,0.79,-0.08
+75K811,bullying,Bullying is rare,0.88,0.98,0.1
+75M811,bullying,Bullying is rare,0.86,0.9,0.04
+02M282,bullying,Bullying is rare,0.84,0.56,-0.28
+02M896,bullying,Bullying is rare,0.86,0.66,-0.2
+10X308,bullying,Bullying is rare,0.74,0.8,0.06
+25Q294,bullying,Bullying is rare,0.75,0.57,-0.18
+31R034,bullying,Bullying is rare,0.78,0.69,-0.09
+02M255,bullying,Bullying is rare,0.87,0.77,-0.1
+02M316,bullying,Bullying is rare,0.89,0.9,0.01
+02M459,bullying,Bullying is rare,0.8,0.68,-0.12
+08X452,bullying,Bullying is rare,0.82,1.0,0.18
+12X641,bullying,Bullying is rare,0.81,0.71,-0.1
+15K429,bullying,Bullying is rare,0.86,0.8,-0.06
+19K089,bullying,Bullying is rare,0.83,0.66,-0.17
+20K163,bullying,Bullying is rare,0.84,0.86,0.02
+24Q550,bullying,Bullying is rare,0.87,0.9,0.03
+01M292,bullying,Bullying is rare,0.84,0.91,0.07
+02M374,bullying,Bullying is rare,0.85,0.83,-0.02
+02M425,bullying,Bullying is rare,0.84,0.87,0.03
+02M531,bullying,Bullying is rare,0.82,0.57,-0.25
+02M605,bullying,Bullying is rare,0.93,0.84,-0.09
+06M528,bullying,Bullying is rare,0.94,0.84,-0.1
+09X229,bullying,Bullying is rare,0.8,0.47,-0.33
+14K474,bullying,Bullying is rare,0.81,0.73,-0.08
+19K659,bullying,Bullying is rare,0.84,0.69,-0.15
+24Q113,bullying,Bullying is rare,0.8,0.83,0.03
+26Q430,bullying,Bullying is rare,0.82,0.66,-0.16
+75X168,bullying,Bullying is rare,0.79,0.72,-0.07
+01M515,bullying,Bullying is rare,0.86,0.72,-0.14
+02M397,bullying,Bullying is rare,0.85,0.75,-0.1
+02M420,bullying,Bullying is rare,0.84,0.67,-0.17
+02M551,bullying,Bullying is rare,0.79,0.33,-0.46
+06M187,bullying,Bullying is rare,0.78,0.66,-0.12
+06M467,bullying,Bullying is rare,0.82,0.73,-0.09
+12X479,bullying,Bullying is rare,0.82,0.45,-0.37
+15K442,bullying,Bullying is rare,0.79,0.68,-0.11
+21K121,bullying,Bullying is rare,0.76,0.81,0.05
+24Q264,bullying,Bullying is rare,0.79,0.69,-0.1
+30Q258,bullying,Bullying is rare,0.81,0.71,-0.1
+30Q301,bullying,Bullying is rare,0.83,0.58,-0.25
+75K369,bullying,Bullying is rare,0.78,0.68,-0.1
+03M247,bullying,Bullying is rare,0.8,0.72,-0.08
+06M324,bullying,Bullying is rare,0.87,0.95,0.08
+06M463,bullying,Bullying is rare,0.85,0.86,0.01
+06M552,bullying,Bullying is rare,0.82,0.61,-0.21
+07X298,bullying,Bullying is rare,0.73,0.15,-0.58
+07X334,bullying,Bullying is rare,0.8,0.76,-0.04
+07X495,bullying,Bullying is rare,0.85,0.86,0.01
+08X312,bullying,Bullying is rare,0.83,0.89,0.06
+13K439,bullying,Bullying is rare,0.85,0.72,-0.13
+19K171,bullying,Bullying is rare,0.75,0.86,0.11
+23K643,bullying,Bullying is rare,0.87,0.88,0.01
+23K647,bullying,Bullying is rare,0.91,0.71,-0.2
+24Q560,bullying,Bullying is rare,0.77,0.5,-0.27
+26Q074,bullying,Bullying is rare,0.76,0.69,-0.07
+27Q323,bullying,Bullying is rare,0.78,0.59,-0.19
+30Q122,bullying,Bullying is rare,0.78,0.51,-0.27
+31R007,bullying,Bullying is rare,0.68,0.63,-0.05
+75Q009,bullying,Bullying is rare,0.73,0.65,-0.08
+84X486,bullying,Bullying is rare,0.75,0.7,-0.05
+01M450,bullying,Bullying is rare,0.8,0.47,-0.33
+02M413,bullying,Bullying is rare,0.75,0.5,-0.25
+02M533,bullying,Bullying is rare,0.83,0.64,-0.19
+03M054,bullying,Bullying is rare,0.79,0.78,-0.01
+03M417,bullying,Bullying is rare,0.81,0.48,-0.33
+06M346,bullying,Bullying is rare,0.8,0.48,-0.32
+10X213,bullying,Bullying is rare,0.82,0.89,0.07
+12X251,bullying,Bullying is rare,0.8,0.44,-0.36
+14K558,bullying,Bullying is rare,0.85,0.82,-0.03
+15K667,bullying,Bullying is rare,0.83,0.47,-0.36
+20K490,bullying,Bullying is rare,0.8,0.63,-0.17
+24Q058,bullying,Bullying is rare,0.88,0.73,-0.15
+24Q236,bullying,Bullying is rare,0.86,0.59,-0.27
+27Q324,bullying,Bullying is rare,0.78,0.67,-0.11
+27Q650,bullying,Bullying is rare,0.75,0.37,-0.38
+31R600,bullying,Bullying is rare,0.77,0.68,-0.09
+32K562,bullying,Bullying is rare,0.78,0.86,0.08
+84X395,bullying,Bullying is rare,0.82,0.77,-0.05
+02M289,bullying,Bullying is rare,0.8,0.76,-0.04
+02M519,bullying,Bullying is rare,0.84,0.72,-0.12
+02M529,bullying,Bullying is rare,0.86,1.0,0.14
+05M148,bullying,Bullying is rare,0.82,0.53,-0.29
+05M285,bullying,Bullying is rare,0.91,1.0,0.09
+07X527,bullying,Bullying is rare,0.82,0.73,-0.09
+07X625,bullying,Bullying is rare,0.79,0.65,-0.14
+08X131,bullying,Bullying is rare,0.75,0.5,-0.25
+10X434,bullying,Bullying is rare,0.78,0.86,0.08
+10X477,bullying,Bullying is rare,0.84,0.68,-0.16
+13K595,bullying,Bullying is rare,0.86,0.75,-0.11
+15K443,bullying,Bullying is rare,0.77,0.85,0.08
+18K629,bullying,Bullying is rare,0.87,0.9,0.03
+24Q455,bullying,Bullying is rare,0.79,0.59,-0.2
+24Q530,bullying,Bullying is rare,0.86,0.61,-0.25
+25Q263,bullying,Bullying is rare,0.77,0.7,-0.07
+27Q302,bullying,Bullying is rare,0.8,0.73,-0.07
+31R075,bullying,Bullying is rare,0.72,0.75,0.03
+31R455,bullying,Bullying is rare,0.76,0.62,-0.14
+84X471,bullying,Bullying is rare,0.81,0.7,-0.11
+84X597,bullying,Bullying is rare,0.84,0.83,-0.01
+02M408,bullying,Bullying is rare,0.84,0.54,-0.3
+02M543,bullying,Bullying is rare,0.8,0.73,-0.07
+04M505,bullying,Bullying is rare,0.88,0.67,-0.21
+05M286,bullying,Bullying is rare,0.67,0.45,-0.22
+06M223,bullying,Bullying is rare,0.8,0.63,-0.17
+09X303,bullying,Bullying is rare,0.85,0.9,0.05
+12X480,bullying,Bullying is rare,0.86,0.75,-0.11
+14K685,bullying,Bullying is rare,0.83,0.6,-0.23
+17K408,bullying,Bullying is rare,0.8,0.83,0.03
+20K505,bullying,Bullying is rare,0.8,0.59,-0.21
+27Q308,bullying,Bullying is rare,0.8,0.73,-0.07
+30Q417,bullying,Bullying is rare,0.79,0.45,-0.34
+30Q575,bullying,Bullying is rare,0.76,0.45,-0.31
+75M226,bullying,Bullying is rare,0.82,0.95,0.13
+75X721,bullying,Bullying is rare,0.75,0.76,0.01
+84K970,bullying,Bullying is rare,0.91,0.83,-0.08
+84X393,bullying,Bullying is rare,0.83,0.76,-0.07
+84X553,bullying,Bullying is rare,0.82,0.59,-0.23
+84X611,bullying,Bullying is rare,0.86,0.79,-0.07
+02M313,bullying,Bullying is rare,0.96,0.88,-0.08
+02M437,bullying,Bullying is rare,0.8,0.57,-0.23
+02M438,bullying,Bullying is rare,0.88,0.72,-0.16
+03M245,bullying,Bullying is rare,0.71,0.88,0.17
+03M610,bullying,Bullying is rare,0.8,0.56,-0.24
+06M210,bullying,Bullying is rare,0.83,0.93,0.1
+06M368,bullying,Bullying is rare,0.71,0.79,0.08
+09X517,bullying,Bullying is rare,0.84,0.79,-0.05
+10X546,bullying,Bullying is rare,0.73,0.67,-0.06
+11X288,bullying,Bullying is rare,0.8,0.7,-0.1
+12X550,bullying,Bullying is rare,0.77,0.52,-0.25
+16K267,bullying,Bullying is rare,0.9,0.67,-0.23
+17K382,bullying,Bullying is rare,0.71,0.6,-0.11
+21K337,bullying,Bullying is rare,0.79,0.24,-0.55
+21K344,bullying,Bullying is rare,0.79,0.5,-0.29
+28Q680,bullying,Bullying is rare,0.77,0.65,-0.12
+30Q502,bullying,Bullying is rare,0.78,0.71,-0.07
+30Q555,bullying,Bullying is rare,0.81,0.53,-0.28
+84K758,bullying,Bullying is rare,0.73,0.6,-0.13
+84Q083,bullying,Bullying is rare,0.79,0.85,0.06
+84X489,bullying,Bullying is rare,0.75,0.75,0.0
+07X379,bullying,Bullying is rare,0.86,0.69,-0.17
+09X327,bullying,Bullying is rare,0.8,0.71,-0.09
+10X284,bullying,Bullying is rare,0.85,0.83,-0.02
+17K354,bullying,Bullying is rare,0.79,0.75,-0.04
+19K618,bullying,Bullying is rare,0.73,0.58,-0.15
+20K609,bullying,Bullying is rare,0.78,0.73,-0.05
+24Q311,bullying,Bullying is rare,0.72,0.31,-0.41
+25Q281,bullying,Bullying is rare,0.8,0.54,-0.26
+30Q010,bullying,Bullying is rare,0.72,0.43,-0.29
+84Q321,bullying,Bullying is rare,0.76,0.46,-0.3
+02M432,bullying,Bullying is rare,0.74,0.57,-0.17
+02M615,bullying,Bullying is rare,0.82,0.63,-0.19
+09X403,bullying,Bullying is rare,0.77,0.63,-0.14
+10X549,bullying,Bullying is rare,0.8,0.7,-0.1
+11X083,bullying,Bullying is rare,0.74,0.68,-0.06
+19K583,bullying,Bullying is rare,0.78,0.75,-0.03
+21K239,bullying,Bullying is rare,0.76,0.75,-0.01
+21K348,bullying,Bullying is rare,0.8,0.6,-0.2
+22K555,bullying,Bullying is rare,0.82,0.77,-0.05
+24Q049,bullying,Bullying is rare,0.78,0.74,-0.04
+25Q252,bullying,Bullying is rare,0.84,0.66,-0.18
+27Q232,bullying,Bullying is rare,0.76,0.63,-0.13
+30Q078,bullying,Bullying is rare,0.76,0.6,-0.16
+30Q235,bullying,Bullying is rare,0.81,0.64,-0.17
+32K162,bullying,Bullying is rare,0.79,0.55,-0.24
+75K771,bullying,Bullying is rare,0.69,1.0,0.31
+01M378,bullying,Bullying is rare,0.81,0.82,0.01
+02M139,bullying,Bullying is rare,0.83,0.5,-0.33
+02M280,bullying,Bullying is rare,0.84,0.68,-0.16
+06M293,bullying,Bullying is rare,0.75,0.62,-0.13
+06M540,bullying,Bullying is rare,0.77,0.61,-0.16
+07X223,bullying,Bullying is rare,0.75,0.61,-0.14
+09X227,bullying,Bullying is rare,0.77,0.9,0.13
+10X228,bullying,Bullying is rare,0.73,0.75,0.02
+10X374,bullying,Bullying is rare,0.74,0.58,-0.16
+11X108,bullying,Bullying is rare,0.75,0.81,0.06
+11X508,bullying,Bullying is rare,0.78,0.63,-0.15
+15K656,bullying,Bullying is rare,0.75,0.68,-0.07
+19K965,bullying,Bullying is rare,0.83,0.9,0.07
+20K445,bullying,Bullying is rare,0.76,0.61,-0.15
+20K936,bullying,Bullying is rare,0.72,0.54,-0.18
+21K525,bullying,Bullying is rare,0.75,0.52,-0.23
+22K207,bullying,Bullying is rare,0.72,0.59,-0.13
+24Q102,bullying,Bullying is rare,0.74,0.75,0.01
+25Q240,bullying,Bullying is rare,0.77,0.61,-0.16
+26Q495,bullying,Bullying is rare,0.77,0.6,-0.17
+28Q350,bullying,Bullying is rare,0.74,0.67,-0.07
+28Q686,bullying,Bullying is rare,0.77,0.63,-0.14
+29Q313,bullying,Bullying is rare,0.83,0.74,-0.09
+30Q291,bullying,Bullying is rare,0.73,0.53,-0.2
+32K349,bullying,Bullying is rare,0.78,0.75,-0.03
+75K036,bullying,Bullying is rare,0.89,0.7,-0.19
+84K417,bullying,Bullying is rare,0.73,0.39,-0.34
+84X539,bullying,Bullying is rare,0.78,0.7,-0.08
+02M114,bullying,Bullying is rare,0.69,0.38,-0.31
+02M276,bullying,Bullying is rare,0.67,0.65,-0.02
+02M303,bullying,Bullying is rare,0.69,0.42,-0.27
+02M449,bullying,Bullying is rare,0.77,0.39,-0.38
+06M462,bullying,Bullying is rare,0.78,0.72,-0.06
+08X320,bullying,Bullying is rare,0.73,0.79,0.06
+09X324,bullying,Bullying is rare,0.75,0.67,-0.08
+10X353,bullying,Bullying is rare,0.78,0.62,-0.16
+11X509,bullying,Bullying is rare,0.76,0.77,0.01
+11X542,bullying,Bullying is rare,0.83,0.7,-0.13
+13K492,bullying,Bullying is rare,0.66,0.69,0.03
+14K071,bullying,Bullying is rare,0.81,0.74,-0.07
+14K488,bullying,Bullying is rare,0.81,0.62,-0.19
+19K663,bullying,Bullying is rare,0.73,0.36,-0.37
+20K180,bullying,Bullying is rare,0.7,0.56,-0.14
+20K407,bullying,Bullying is rare,0.68,0.63,-0.05
+31R440,bullying,Bullying is rare,0.73,0.57,-0.16
+31R460,bullying,Bullying is rare,0.72,0.51,-0.21
+32K556,bullying,Bullying is rare,0.82,0.52,-0.3
+75M094,bullying,Bullying is rare,0.79,0.93,0.14
+84X398,bullying,Bullying is rare,0.72,0.72,0.0
+84X610,bullying,Bullying is rare,0.8,0.32,-0.48
+02M308,bullying,Bullying is rare,0.79,0.79,0.0
+03M307,bullying,Bullying is rare,0.77,0.5,-0.27
+06M143,bullying,Bullying is rare,0.75,1.0,0.25
+06M348,bullying,Bullying is rare,0.73,0.5,-0.23
+08X424,bullying,Bullying is rare,0.75,0.46,-0.29
+08X561,bullying,Bullying is rare,0.77,0.44,-0.33
+12X682,bullying,Bullying is rare,0.83,0.52,-0.31
+14K610,bullying,Bullying is rare,0.74,0.73,-0.01
+15K676,bullying,Bullying is rare,0.83,0.87,0.04
+19K764,bullying,Bullying is rare,0.76,0.67,-0.09
+20K229,bullying,Bullying is rare,0.74,0.87,0.13
+20K485,bullying,Bullying is rare,0.75,0.49,-0.26
+21K410,bullying,Bullying is rare,0.79,0.74,-0.05
+22K535,bullying,Bullying is rare,0.76,0.54,-0.22
+22K890,bullying,Bullying is rare,0.71,0.74,0.03
+24Q485,bullying,Bullying is rare,0.77,0.7,-0.07
+24Q585,bullying,Bullying is rare,0.73,0.63,-0.1
+25Q670,bullying,Bullying is rare,0.79,0.63,-0.16
+26Q067,bullying,Bullying is rare,0.72,0.47,-0.25
+27Q207,bullying,Bullying is rare,0.71,0.59,-0.12
+27Q314,bullying,Bullying is rare,0.81,0.71,-0.1
+28Q287,bullying,Bullying is rare,0.63,0.08,-0.55
+28Q505,bullying,Bullying is rare,0.71,0.53,-0.18
+30Q204,bullying,Bullying is rare,0.67,0.82,0.15
+30Q227,bullying,Bullying is rare,0.67,0.48,-0.19
+30Q445,bullying,Bullying is rare,0.77,0.42,-0.35
+31R026,bullying,Bullying is rare,0.7,0.81,0.11
+32K168,bullying,Bullying is rare,0.74,0.52,-0.22
+75X723,bullying,Bullying is rare,0.68,0.69,0.01
+84M707,bullying,Bullying is rare,0.88,0.92,0.04
+84Q380,bullying,Bullying is rare,0.72,0.46,-0.26
+84X429,bullying,Bullying is rare,0.78,0.68,-0.1
+84X620,bullying,Bullying is rare,0.87,0.81,-0.06
+02M104,bullying,Bullying is rare,0.66,0.41,-0.25
+02M312,bullying,Bullying is rare,0.7,0.59,-0.11
+02M489,bullying,Bullying is rare,0.79,0.84,0.05
+02M534,bullying,Bullying is rare,0.73,0.26,-0.47
+02M544,bullying,Bullying is rare,0.68,0.62,-0.06
+05M362,bullying,Bullying is rare,0.72,0.44,-0.28
+08X432,bullying,Bullying is rare,0.72,0.71,-0.01
+08X530,bullying,Bullying is rare,0.8,0.81,0.01
+11X249,bullying,Bullying is rare,0.81,0.78,-0.03
+11X418,bullying,Bullying is rare,0.76,0.53,-0.23
+14K084,bullying,Bullying is rare,0.74,0.8,0.06
+14K126,bullying,Bullying is rare,0.73,0.86,0.13
+15K497,bullying,Bullying is rare,0.71,0.3,-0.41
+17K524,bullying,Bullying is rare,0.75,0.6,-0.15
+20K259,bullying,Bullying is rare,0.68,0.63,-0.05
+21K540,bullying,Bullying is rare,0.69,0.57,-0.12
+22K425,bullying,Bullying is rare,0.73,0.59,-0.14
+26Q172,bullying,Bullying is rare,0.66,0.44,-0.22
+26Q415,bullying,Bullying is rare,0.72,0.53,-0.19
+27Q475,bullying,Bullying is rare,0.75,0.6,-0.15
+28Q284,bullying,Bullying is rare,0.72,0.48,-0.24
+31R048,bullying,Bullying is rare,0.68,0.7,0.02
+31R445,bullying,Bullying is rare,0.73,0.69,-0.04
+84X491,bullying,Bullying is rare,0.8,0.62,-0.18
+84X629,bullying,Bullying is rare,0.81,0.73,-0.08
+01M332,bullying,Bullying is rare,0.76,0.63,-0.13
+02M131,bullying,Bullying is rare,0.76,0.61,-0.15
+02M305,bullying,Bullying is rare,0.8,0.55,-0.25
+02M600,bullying,Bullying is rare,0.79,0.61,-0.18
+04M012,bullying,Bullying is rare,0.68,0.5,-0.18
+04M224,bullying,Bullying is rare,0.6,0.43,-0.17
+06M018,bullying,Bullying is rare,0.87,0.81,-0.06
+07X005,bullying,Bullying is rare,0.71,0.51,-0.2
+07X221,bullying,Bullying is rare,0.8,0.59,-0.21
+07X473,bullying,Bullying is rare,0.75,0.48,-0.27
+10X206,bullying,Bullying is rare,0.71,0.48,-0.23
+13K266,bullying,Bullying is rare,0.83,0.73,-0.1
+17K138,bullying,Bullying is rare,0.72,0.72,0.0
+17K751,bullying,Bullying is rare,0.66,0.46,-0.2
+24Q077,bullying,Bullying is rare,0.71,0.47,-0.24
+25Q499,bullying,Bullying is rare,0.72,0.53,-0.19
+28Q325,bullying,Bullying is rare,0.78,0.81,0.03
+30Q145,bullying,Bullying is rare,0.72,0.53,-0.19
+32K552,bullying,Bullying is rare,0.76,0.53,-0.23
+84M202,bullying,Bullying is rare,0.76,0.39,-0.37
+84M284,bullying,Bullying is rare,0.7,0.26,-0.44
+84X165,bullying,Bullying is rare,0.75,0.67,-0.08
+02M419,bullying,Bullying is rare,0.86,0.59,-0.27
+02M427,bullying,Bullying is rare,0.78,0.47,-0.31
+02M655,bullying,Bullying is rare,0.84,0.67,-0.17
+03M291,bullying,Bullying is rare,0.73,0.4,-0.33
+05M161,bullying,Bullying is rare,0.7,0.6,-0.1
+06M278,bullying,Bullying is rare,0.74,0.61,-0.13
+07X224,bullying,Bullying is rare,0.69,0.46,-0.23
+08X302,bullying,Bullying is rare,0.7,0.83,0.13
+09X250,bullying,Bullying is rare,0.76,0.81,0.05
+10X280,bullying,Bullying is rare,0.64,0.64,0.0
+10X438,bullying,Bullying is rare,0.76,0.47,-0.29
+10X439,bullying,Bullying is rare,0.77,0.88,0.11
+11X105,bullying,Bullying is rare,0.84,0.75,-0.09
+12X242,bullying,Bullying is rare,0.72,0.52,-0.2
+12X341,bullying,Bullying is rare,0.73,0.76,0.03
+13K605,bullying,Bullying is rare,0.76,0.57,-0.19
+14K050,bullying,Bullying is rare,0.66,0.6,-0.06
+14K478,bullying,Bullying is rare,0.76,0.66,-0.1
+14K582,bullying,Bullying is rare,0.66,0.71,0.05
+15K051,bullying,Bullying is rare,0.66,0.41,-0.25
+15K592,bullying,Bullying is rare,0.76,0.44,-0.32
+18K635,bullying,Bullying is rare,0.9,0.5,-0.4
+19K760,bullying,Bullying is rare,0.74,0.47,-0.27
+20K686,bullying,Bullying is rare,0.71,0.48,-0.23
+21K228,bullying,Bullying is rare,0.7,0.6,-0.1
+22K611,bullying,Bullying is rare,0.75,0.69,-0.06
+23K644,bullying,Bullying is rare,0.73,0.78,0.05
+25Q189,bullying,Bullying is rare,0.79,0.7,-0.09
+25Q425,bullying,Bullying is rare,0.74,0.58,-0.16
+26Q216,bullying,Bullying is rare,0.73,0.47,-0.26
+28Q310,bullying,Bullying is rare,0.65,0.38,-0.27
+29Q492,bullying,Bullying is rare,0.75,0.76,0.01
+84X202,bullying,Bullying is rare,0.79,0.72,-0.07
+03M333,bullying,Bullying is rare,0.65,0.32,-0.33
+07X500,bullying,Bullying is rare,0.78,0.87,0.09
+08X558,bullying,Bullying is rare,0.69,0.7,0.01
+09X252,bullying,Bullying is rare,0.79,0.39,-0.4
+09X361,bullying,Bullying is rare,0.77,0.74,-0.03
+09X505,bullying,Bullying is rare,0.71,0.53,-0.18
+10X003,bullying,Bullying is rare,0.81,0.81,0.0
+10X015,bullying,Bullying is rare,0.7,0.53,-0.17
+14K561,bullying,Bullying is rare,0.78,0.82,0.04
+16K765,bullying,Bullying is rare,0.73,0.69,-0.04
+19K452,bullying,Bullying is rare,0.77,0.14,-0.63
+19K661,bullying,Bullying is rare,0.71,0.53,-0.18
+20K201,bullying,Bullying is rare,0.69,0.74,0.05
+21K096,bullying,Bullying is rare,0.73,0.47,-0.26
+23K514,bullying,Bullying is rare,0.75,0.5,-0.25
+24Q119,bullying,Bullying is rare,0.63,0.33,-0.3
+24Q267,bullying,Bullying is rare,0.79,0.68,-0.11
+27Q480,bullying,Bullying is rare,0.69,0.58,-0.11
+28Q896,bullying,Bullying is rare,0.69,0.64,-0.05
+29Q326,bullying,Bullying is rare,0.75,0.48,-0.27
+30Q286,bullying,Bullying is rare,0.69,0.35,-0.34
+32K403,bullying,Bullying is rare,0.7,0.35,-0.35
+75R025,bullying,Bullying is rare,0.56,0.5,-0.06
+01M034,bullying,Bullying is rare,0.58,0.5,-0.08
+02M399,bullying,Bullying is rare,0.73,0.71,-0.02
+03M403,bullying,Bullying is rare,0.78,0.71,-0.07
+04M108,bullying,Bullying is rare,0.71,0.57,-0.14
+07X548,bullying,Bullying is rare,0.74,0.5,-0.24
+08X293,bullying,Bullying is rare,0.75,0.93,0.18
+09X412,bullying,Bullying is rare,0.73,0.48,-0.25
+10X141,bullying,Bullying is rare,0.64,0.46,-0.18
+10X225,bullying,Bullying is rare,0.74,0.47,-0.27
+11X514,bullying,Bullying is rare,0.75,0.54,-0.21
+11X529,bullying,Bullying is rare,0.75,0.63,-0.12
+12X388,bullying,Bullying is rare,0.78,0.82,0.04
+13K301,bullying,Bullying is rare,0.67,1.0,0.33
+16K498,bullying,Bullying is rare,0.74,0.37,-0.37
+17K537,bullying,Bullying is rare,0.74,0.69,-0.05
+18K588,bullying,Bullying is rare,0.65,0.53,-0.12
+18K642,bullying,Bullying is rare,0.71,0.64,-0.07
+19K507,bullying,Bullying is rare,0.77,0.61,-0.16
+21K303,bullying,Bullying is rare,0.64,0.7,0.06
+21K620,bullying,Bullying is rare,0.7,0.37,-0.33
+23K155,bullying,Bullying is rare,0.7,0.62,-0.08
+24Q005,bullying,Bullying is rare,0.65,0.23,-0.42
+24Q073,bullying,Bullying is rare,0.7,0.57,-0.13
+25Q194,bullying,Bullying is rare,0.7,0.32,-0.38
+27Q137,bullying,Bullying is rare,0.65,0.35,-0.3
+29Q272,bullying,Bullying is rare,0.68,0.71,0.03
+31R072,bullying,Bullying is rare,0.62,0.5,-0.12
+75M169,bullying,Bullying is rare,0.7,0.6,-0.1
+84X255,bullying,Bullying is rare,0.64,0.88,0.24
+84X345,bullying,Bullying is rare,0.69,0.5,-0.19
+84X387,bullying,Bullying is rare,0.7,0.53,-0.17
+01M140,bullying,Bullying is rare,0.76,0.38,-0.38
+02M546,bullying,Bullying is rare,0.73,0.31,-0.42
+03M402,bullying,Bullying is rare,0.8,0.47,-0.33
+03M860,bullying,Bullying is rare,0.65,0.3,-0.35
+06M468,bullying,Bullying is rare,0.76,0.79,0.03
+09X329,bullying,Bullying is rare,0.74,0.5,-0.24
+10X264,bullying,Bullying is rare,0.73,0.59,-0.14
+10X440,bullying,Bullying is rare,0.73,0.33,-0.4
+11X275,bullying,Bullying is rare,0.74,0.75,0.01
+11X513,bullying,Bullying is rare,0.76,0.67,-0.09
+13K616,bullying,Bullying is rare,0.72,0.3,-0.42
+15K088,bullying,Bullying is rare,0.65,0.71,0.06
+18K566,bullying,Bullying is rare,0.72,0.65,-0.07
+18K576,bullying,Bullying is rare,0.79,0.53,-0.26
+18K633,bullying,Bullying is rare,0.71,0.74,0.03
+19K654,bullying,Bullying is rare,0.64,0.4,-0.24
+20K062,bullying,Bullying is rare,0.65,0.58,-0.07
+21K098,bullying,Bullying is rare,0.64,0.54,-0.1
+22K078,bullying,Bullying is rare,0.67,0.61,-0.06
+24Q093,bullying,Bullying is rare,0.64,0.51,-0.13
+26Q315,bullying,Bullying is rare,0.74,0.51,-0.23
+27Q053,bullying,Bullying is rare,0.7,0.4,-0.3
+27Q146,bullying,Bullying is rare,0.68,0.5,-0.18
+32K384,bullying,Bullying is rare,0.66,0.59,-0.07
+84K360,bullying,Bullying is rare,0.71,0.55,-0.16
+84M353,bullying,Bullying is rare,0.75,0.49,-0.26
+84Q298,bullying,Bullying is rare,0.77,0.71,-0.06
+84Q359,bullying,Bullying is rare,0.68,0.74,0.06
+84Q428,bullying,Bullying is rare,0.79,0.41,-0.38
+84X419,bullying,Bullying is rare,0.72,0.68,-0.04
+84X635,bullying,Bullying is rare,0.74,0.58,-0.16
+08X071,bullying,Bullying is rare,0.62,0.63,0.01
+08X348,bullying,Bullying is rare,0.73,0.7,-0.03
+08X371,bullying,Bullying is rare,0.7,0.58,-0.12
+09X568,bullying,Bullying is rare,0.72,0.59,-0.13
+10X363,bullying,Bullying is rare,0.72,0.64,-0.08
+10X447,bullying,Bullying is rare,0.73,0.44,-0.29
+11X019,bullying,Bullying is rare,0.66,0.71,0.05
+11X181,bullying,Bullying is rare,0.74,0.64,-0.1
+11X545,bullying,Bullying is rare,0.71,0.58,-0.13
+11X556,bullying,Bullying is rare,0.57,0.67,0.1
+14K614,bullying,Bullying is rare,0.74,0.74,0.0
+16K681,bullying,Bullying is rare,0.56,0.43,-0.13
+17K353,bullying,Bullying is rare,0.65,0.62,-0.03
+19K510,bullying,Bullying is rare,0.73,0.5,-0.23
+19K639,bullying,Bullying is rare,0.73,0.63,-0.1
+19K935,bullying,Bullying is rare,0.71,0.59,-0.12
+24Q128,bullying,Bullying is rare,0.6,0.52,-0.08
+25Q460,bullying,Bullying is rare,0.64,0.37,-0.27
+27Q319,bullying,Bullying is rare,0.65,0.18,-0.47
+28Q157,bullying,Bullying is rare,0.7,0.34,-0.36
+28Q217,bullying,Bullying is rare,0.65,0.4,-0.25
+31R085,bullying,Bullying is rare,0.7,0.48,-0.22
+32K045,bullying,Bullying is rare,0.62,0.91,0.29
+84K037,bullying,Bullying is rare,0.76,0.86,0.1
+84K473,bullying,Bullying is rare,0.74,0.55,-0.19
+84K730,bullying,Bullying is rare,0.77,0.79,0.02
+84X364,bullying,Bullying is rare,0.88,0.85,-0.03
+02M135,bullying,Bullying is rare,0.79,0.74,-0.05
+02M217,bullying,Bullying is rare,0.65,0.31,-0.34
+02M393,bullying,Bullying is rare,0.73,0.39,-0.34
+03M862,bullying,Bullying is rare,0.61,0.38,-0.23
+04M680,bullying,Bullying is rare,0.84,0.78,-0.06
+05M046,bullying,Bullying is rare,0.71,0.39,-0.32
+05M514,bullying,Bullying is rare,0.61,0.79,0.18
+05M670,bullying,Bullying is rare,0.65,0.5,-0.15
+08X101,bullying,Bullying is rare,0.63,0.41,-0.22
+08X405,bullying,Bullying is rare,0.72,0.53,-0.19
+10X433,bullying,Bullying is rare,0.78,0.77,-0.01
+11X194,bullying,Bullying is rare,0.58,0.42,-0.16
+11X299,bullying,Bullying is rare,0.78,0.8,0.02
+11X468,bullying,Bullying is rare,0.58,0.5,-0.08
+12X521,bullying,Bullying is rare,0.76,0.56,-0.2
+13K351,bullying,Bullying is rare,0.65,0.42,-0.23
+14K477,bullying,Bullying is rare,0.78,0.67,-0.11
+15K464,bullying,Bullying is rare,0.67,0.8,0.13
+15K821,bullying,Bullying is rare,0.66,0.29,-0.37
+17K002,bullying,Bullying is rare,0.69,0.25,-0.44
+17K548,bullying,Bullying is rare,0.7,0.6,-0.1
+18K637,bullying,Bullying is rare,0.74,0.68,-0.06
+19K683,bullying,Bullying is rare,0.73,0.5,-0.23
+21K099,bullying,Bullying is rare,0.49,0.65,0.16
+21K281,bullying,Bullying is rare,0.63,0.38,-0.25
+25Q185,bullying,Bullying is rare,0.67,0.58,-0.09
+30Q367,bullying,Bullying is rare,0.69,0.5,-0.19
+31R024,bullying,Bullying is rare,0.68,0.66,-0.02
+31R450,bullying,Bullying is rare,0.74,0.48,-0.26
+32K291,bullying,Bullying is rare,0.72,0.38,-0.34
+84Q705,bullying,Bullying is rare,0.63,0.44,-0.19
+84Q706,bullying,Bullying is rare,0.68,0.38,-0.3
+84X346,bullying,Bullying is rare,0.76,0.63,-0.13
+84X389,bullying,Bullying is rare,0.71,0.87,0.16
+84X612,bullying,Bullying is rare,0.68,0.76,0.08
+02M126,bullying,Bullying is rare,0.63,0.45,-0.18
+03M494,bullying,Bullying is rare,0.75,0.36,-0.39
+04M825,bullying,Bullying is rare,0.69,0.71,0.02
+05M517,bullying,Bullying is rare,0.7,0.85,0.15
+06M366,bullying,Bullying is rare,0.62,0.53,-0.09
+07X551,bullying,Bullying is rare,0.72,0.46,-0.26
+09X263,bullying,Bullying is rare,0.7,0.32,-0.38
+09X454,bullying,Bullying is rare,0.72,0.38,-0.34
+09X594,bullying,Bullying is rare,0.71,0.6,-0.11
+10X237,bullying,Bullying is rare,0.73,0.62,-0.11
+10X268,bullying,Bullying is rare,0.73,0.36,-0.37
+10X368,bullying,Bullying is rare,0.64,0.64,0.0
+11X290,bullying,Bullying is rare,0.7,0.8,0.1
+13K527,bullying,Bullying is rare,0.72,0.48,-0.24
+17K122,bullying,Bullying is rare,0.74,0.72,-0.02
+17K547,bullying,Bullying is rare,0.71,0.62,-0.09
+20K104,bullying,Bullying is rare,0.66,0.65,-0.01
+23K664,bullying,Bullying is rare,0.64,0.85,0.21
+25Q285,bullying,Bullying is rare,0.67,0.67,0.0
+30Q127,bullying,Bullying is rare,0.62,0.41,-0.21
+30Q230,bullying,Bullying is rare,0.63,0.39,-0.24
+31R080,bullying,Bullying is rare,0.66,0.7,0.04
+75K140,bullying,Bullying is rare,0.61,0.54,-0.07
+75X754,bullying,Bullying is rare,0.71,0.35,-0.36
+84K895,bullying,Bullying is rare,0.66,0.69,0.03
+84X460,bullying,Bullying is rare,0.7,0.59,-0.11
+02M298,bullying,Bullying is rare,0.66,0.41,-0.25
+02M422,bullying,Bullying is rare,0.56,0.36,-0.2
+09X218,bullying,Bullying is rare,0.64,0.67,0.03
+09X241,bullying,Bullying is rare,0.69,0.71,0.02
+11X127,bullying,Bullying is rare,0.59,0.34,-0.25
+12X316,bullying,Bullying is rare,0.64,0.65,0.01
+27Q260,bullying,Bullying is rare,0.7,0.32,-0.38
+27Q262,bullying,Bullying is rare,0.63,0.44,-0.19
+28Q167,bullying,Bullying is rare,0.62,0.46,-0.16
+29Q248,bullying,Bullying is rare,0.73,0.58,-0.15
+29Q283,bullying,Bullying is rare,0.73,0.55,-0.18
+29Q355,bullying,Bullying is rare,0.69,0.42,-0.27
+30Q141,bullying,Bullying is rare,0.59,0.36,-0.23
+30Q429,bullying,Bullying is rare,0.67,0.41,-0.26
+32K549,bullying,Bullying is rare,0.72,0.73,0.01
+84M263,bullying,Bullying is rare,0.67,0.52,-0.15
+84M705,bullying,Bullying is rare,0.72,0.68,-0.04
+84X623,bullying,Bullying is rare,0.79,0.74,-0.05
+02M167,bullying,Bullying is rare,0.61,0.18,-0.43
+06M211,bullying,Bullying is rare,0.69,0.93,0.24
+07X670,bullying,Bullying is rare,0.75,0.81,0.06
+09X232,bullying,Bullying is rare,0.65,0.48,-0.17
+09X297,bullying,Bullying is rare,0.71,0.57,-0.14
+09X339,bullying,Bullying is rare,0.75,0.73,-0.02
+09X413,bullying,Bullying is rare,0.65,0.57,-0.08
+10X244,bullying,Bullying is rare,0.67,0.57,-0.1
+11X144,bullying,Bullying is rare,0.69,0.62,-0.07
+11X326,bullying,Bullying is rare,0.58,0.41,-0.17
+12X190,bullying,Bullying is rare,0.6,0.43,-0.17
+12X511,bullying,Bullying is rare,0.73,0.72,-0.01
+13K265,bullying,Bullying is rare,0.7,0.5,-0.2
+13K313,bullying,Bullying is rare,0.6,0.36,-0.24
+13K483,bullying,Bullying is rare,0.63,0.42,-0.21
+13K674,bullying,Bullying is rare,0.64,0.35,-0.29
+17K543,bullying,Bullying is rare,0.66,0.83,0.17
+18K763,bullying,Bullying is rare,0.65,0.71,0.06
+19K953,bullying,Bullying is rare,0.58,0.6,0.02
+20K223,bullying,Bullying is rare,0.62,0.64,0.02
+20K227,bullying,Bullying is rare,0.64,0.42,-0.22
+21K238,bullying,Bullying is rare,0.65,0.68,0.03
+21K288,bullying,Bullying is rare,0.49,0.27,-0.22
+24Q061,bullying,Bullying is rare,0.62,0.33,-0.29
+24Q125,bullying,Bullying is rare,0.6,0.36,-0.24
+25Q250,bullying,Bullying is rare,0.64,0.33,-0.31
+26Q158,bullying,Bullying is rare,0.63,0.54,-0.09
+27Q202,bullying,Bullying is rare,0.6,0.45,-0.15
+29Q295,bullying,Bullying is rare,0.64,0.71,0.07
+31R002,bullying,Bullying is rare,0.55,0.23,-0.32
+75Q023,bullying,Bullying is rare,0.58,0.68,0.1
+75Q256,bullying,Bullying is rare,0.54,0.64,0.1
+84K693,bullying,Bullying is rare,0.69,0.38,-0.31
+84Q414,bullying,Bullying is rare,0.61,0.3,-0.31
+84X309,bullying,Bullying is rare,0.77,0.75,-0.02
+84X581,bullying,Bullying is rare,0.72,0.21,-0.51
+84X592,bullying,Bullying is rare,0.6,0.63,0.03
+02M225,bullying,Bullying is rare,0.57,0.4,-0.17
+02M297,bullying,Bullying is rare,0.66,0.25,-0.41
+05M304,bullying,Bullying is rare,0.71,0.13,-0.58
+07X522,bullying,Bullying is rare,0.7,0.47,-0.23
+08X337,bullying,Bullying is rare,0.64,0.29,-0.35
+08X376,bullying,Bullying is rare,0.62,0.56,-0.06
+09X231,bullying,Bullying is rare,0.53,0.3,-0.23
+09X543,bullying,Bullying is rare,0.66,0.43,-0.23
+10X342,bullying,Bullying is rare,0.69,0.45,-0.24
+11X089,bullying,Bullying is rare,0.58,0.46,-0.12
+12X214,bullying,Bullying is rare,0.52,0.36,-0.16
+12X248,bullying,Bullying is rare,0.68,0.63,-0.05
+12X478,bullying,Bullying is rare,0.73,0.67,-0.06
+13K412,bullying,Bullying is rare,0.74,0.65,-0.09
+15K839,bullying,Bullying is rare,0.68,0.82,0.14
+17K745,bullying,Bullying is rare,0.76,0.58,-0.18
+22K014,bullying,Bullying is rare,0.63,0.66,0.03
+27Q309,bullying,Bullying is rare,0.66,0.48,-0.18
+28Q358,bullying,Bullying is rare,0.57,0.68,0.11
+28Q690,bullying,Bullying is rare,0.66,0.53,-0.13
+30Q450,bullying,Bullying is rare,0.65,0.22,-0.43
+84M100,bullying,Bullying is rare,0.54,0.52,-0.02
+84M478,bullying,Bullying is rare,0.67,0.49,-0.18
+84X185,bullying,Bullying is rare,0.64,0.71,0.07
+84X482,bullying,Bullying is rare,0.68,0.54,-0.14
+84X613,bullying,Bullying is rare,0.68,0.8,0.12
+03M415,bullying,Bullying is rare,0.7,0.59,-0.11
+04M057,bullying,Bullying is rare,0.65,0.47,-0.18
+06M052,bullying,Bullying is rare,0.66,0.65,-0.01
+07X600,bullying,Bullying is rare,0.65,0.65,0.0
+08X301,bullying,Bullying is rare,0.79,0.94,0.15
+09X128,bullying,Bullying is rare,0.61,0.47,-0.14
+11X270,bullying,Bullying is rare,0.7,0.38,-0.32
+12X217,bullying,Bullying is rare,0.59,0.05,-0.54
+12X267,bullying,Bullying is rare,0.64,0.27,-0.37
+12X383,bullying,Bullying is rare,0.57,0.43,-0.14
+13K113,bullying,Bullying is rare,0.55,0.59,0.04
+15K136,bullying,Bullying is rare,0.62,0.51,-0.11
+16K308,bullying,Bullying is rare,0.58,0.36,-0.22
+17K546,bullying,Bullying is rare,0.77,0.46,-0.31
+18K567,bullying,Bullying is rare,0.77,0.68,-0.09
+19K502,bullying,Bullying is rare,0.56,0.46,-0.1
+20K220,bullying,Bullying is rare,0.65,0.65,0.0
+22K206,bullying,Bullying is rare,0.61,0.6,-0.01
+22K234,bullying,Bullying is rare,0.56,0.39,-0.17
+23K392,bullying,Bullying is rare,0.65,0.92,0.27
+23K493,bullying,Bullying is rare,0.66,0.39,-0.27
+25Q025,bullying,Bullying is rare,0.67,0.35,-0.32
+25Q164,bullying,Bullying is rare,0.64,0.31,-0.33
+26Q435,bullying,Bullying is rare,0.71,0.55,-0.16
+27Q124,bullying,Bullying is rare,0.57,0.63,0.06
+27Q282,bullying,Bullying is rare,0.66,0.42,-0.24
+84K406,bullying,Bullying is rare,0.76,0.67,-0.09
+84M341,bullying,Bullying is rare,0.58,0.35,-0.23
+84R070,bullying,Bullying is rare,0.77,0.65,-0.12
+02M520,bullying,Bullying is rare,0.76,0.9,0.14
+03M149,bullying,Bullying is rare,0.54,0.62,0.08
+03M492,bullying,Bullying is rare,0.72,0.47,-0.25
+08X282,bullying,Bullying is rare,0.7,0.8,0.1
+09X022,bullying,Bullying is rare,0.66,0.56,-0.1
+09X323,bullying,Bullying is rare,0.67,0.26,-0.41
+09X593,bullying,Bullying is rare,0.67,0.53,-0.14
+10X037,bullying,Bullying is rare,0.6,0.22,-0.38
+10X351,bullying,Bullying is rare,0.53,0.42,-0.11
+10X390,bullying,Bullying is rare,0.63,0.27,-0.36
+15K447,bullying,Bullying is rare,0.59,0.23,-0.36
+19K218,bullying,Bullying is rare,0.53,0.27,-0.26
+19K662,bullying,Bullying is rare,0.67,0.47,-0.2
+20K192,bullying,Bullying is rare,0.57,0.31,-0.26
+23K184,bullying,Bullying is rare,0.6,0.55,-0.05
+25Q237,bullying,Bullying is rare,0.55,0.46,-0.09
+26Q566,bullying,Bullying is rare,0.69,0.43,-0.26
+29Q208,bullying,Bullying is rare,0.6,0.42,-0.18
+29Q243,bullying,Bullying is rare,0.53,0.55,0.02
+31R861,bullying,Bullying is rare,0.61,0.61,0.0
+32K347,bullying,Bullying is rare,0.58,0.57,-0.01
+84K803,bullying,Bullying is rare,0.67,0.52,-0.15
+84M389,bullying,Bullying is rare,0.69,0.67,-0.02
+84M430,bullying,Bullying is rare,0.6,0.54,-0.06
+84X177,bullying,Bullying is rare,0.74,0.53,-0.21
+84X208,bullying,Bullying is rare,0.78,0.57,-0.21
+84X461,bullying,Bullying is rare,0.68,0.46,-0.22
+84X586,bullying,Bullying is rare,0.65,0.61,-0.04
+01M839,bullying,Bullying is rare,0.65,0.3,-0.35
+04M096,bullying,Bullying is rare,0.61,0.18,-0.43
+04M206,bullying,Bullying is rare,0.61,0.3,-0.31
+08X562,bullying,Bullying is rare,0.57,0.35,-0.22
+09X525,bullying,Bullying is rare,0.64,0.59,-0.05
+10X565,bullying,Bullying is rare,0.69,0.39,-0.3
+11X455,bullying,Bullying is rare,0.68,0.44,-0.24
+12X271,bullying,Bullying is rare,0.59,0.54,-0.05
+13K594,bullying,Bullying is rare,0.76,0.67,-0.09
+13K670,bullying,Bullying is rare,0.64,0.7,0.06
+13K691,bullying,Bullying is rare,0.57,0.38,-0.19
+14K586,bullying,Bullying is rare,0.65,0.38,-0.27
+15K519,bullying,Bullying is rare,0.68,0.63,-0.05
+17K189,bullying,Bullying is rare,0.62,0.59,-0.03
+18K673,bullying,Bullying is rare,0.76,0.53,-0.23
+19K615,bullying,Bullying is rare,0.62,0.28,-0.34
+21K225,bullying,Bullying is rare,0.58,0.57,-0.01
+21K226,bullying,Bullying is rare,0.58,0.44,-0.14
+21K690,bullying,Bullying is rare,0.58,0.26,-0.32
+24Q419,bullying,Bullying is rare,0.54,0.36,-0.18
+25Q219,bullying,Bullying is rare,0.64,0.49,-0.15
+25Q379,bullying,Bullying is rare,0.81,0.3,-0.51
+26Q266,bullying,Bullying is rare,0.62,0.5,-0.12
+27Q210,bullying,Bullying is rare,0.55,0.32,-0.23
+32K545,bullying,Bullying is rare,0.63,0.55,-0.08
+84Q387,bullying,Bullying is rare,0.64,0.67,0.03
+08X467,bullying,Bullying is rare,0.62,0.75,0.13
+09X219,bullying,Bullying is rare,0.6,0.45,-0.15
+09X313,bullying,Bullying is rare,0.61,0.54,-0.07
+11X544,bullying,Bullying is rare,0.68,0.73,0.05
+11X566,bullying,Bullying is rare,0.57,0.71,0.14
+12X129,bullying,Bullying is rare,0.57,0.47,-0.1
+12X286,bullying,Bullying is rare,0.62,0.44,-0.18
+18K581,bullying,Bullying is rare,0.59,0.63,0.04
+23K697,bullying,Bullying is rare,0.67,0.67,0.0
+28Q008,bullying,Bullying is rare,0.57,0.47,-0.1
+29Q259,bullying,Bullying is rare,0.63,0.57,-0.06
+29Q265,bullying,Bullying is rare,0.61,0.52,-0.09
+31R051,bullying,Bullying is rare,0.54,0.35,-0.19
+75M035,bullying,Bullying is rare,0.72,0.31,-0.41
+84M295,bullying,Bullying is rare,0.64,0.45,-0.19
+84X488,bullying,Bullying is rare,0.62,0.56,-0.06
+04M007,bullying,Bullying is rare,0.59,0.44,-0.15
+06M173,bullying,Bullying is rare,0.57,0.34,-0.23
+06M322,bullying,Bullying is rare,0.68,0.76,0.08
+10X391,bullying,Bullying is rare,0.64,0.56,-0.08
+19K907,bullying,Bullying is rare,0.51,0.33,-0.18
+27Q114,bullying,Bullying is rare,0.61,0.69,0.08
+29Q109,bullying,Bullying is rare,0.52,0.53,0.01
+29Q498,bullying,Bullying is rare,0.67,0.56,-0.11
+30Q126,bullying,Bullying is rare,0.54,0.54,0.0
+31R027,bullying,Bullying is rare,0.55,0.23,-0.32
+84K724,bullying,Bullying is rare,0.53,0.53,0.0
+84K738,bullying,Bullying is rare,0.62,0.41,-0.21
+84K928,bullying,Bullying is rare,0.67,0.32,-0.35
+84X394,bullying,Bullying is rare,0.69,0.66,-0.03
+02M296,bullying,Bullying is rare,0.7,0.55,-0.15
+02M347,bullying,Bullying is rare,0.79,0.31,-0.48
+04M072,bullying,Bullying is rare,0.52,0.42,-0.1
+05M123,bullying,Bullying is rare,0.69,0.35,-0.34
+06M319,bullying,Bullying is rare,0.8,0.72,-0.08
+07X029,bullying,Bullying is rare,0.49,0.27,-0.22
+21K468,bullying,Bullying is rare,0.53,0.54,0.01
+22K278,bullying,Bullying is rare,0.48,0.13,-0.35
+22K381,bullying,Bullying is rare,0.69,0.38,-0.31
+29Q268,bullying,Bullying is rare,0.55,0.56,0.01
+32K383,bullying,Bullying is rare,0.65,0.36,-0.29
+84M483,bullying,Bullying is rare,0.54,0.67,0.13
+03M421,bullying,Bullying is rare,0.62,0.39,-0.23
+04M372,bullying,Bullying is rare,0.66,0.5,-0.16
+05M499,bullying,Bullying is rare,0.61,0.41,-0.2
+06M209,bullying,Bullying is rare,0.55,0.35,-0.2
+10X279,bullying,Bullying is rare,0.66,0.81,0.15
+12X318,bullying,Bullying is rare,0.59,0.28,-0.31
+17K539,bullying,Bullying is rare,0.69,0.39,-0.3
+18K563,bullying,Bullying is rare,0.63,0.6,-0.03
+21K209,bullying,Bullying is rare,0.62,0.85,0.23
+23K178,bullying,Bullying is rare,0.68,0.39,-0.29
+25Q200,bullying,Bullying is rare,0.61,0.11,-0.5
+27Q226,bullying,Bullying is rare,0.49,0.27,-0.22
+28Q190,bullying,Bullying is rare,0.5,0.42,-0.08
+29Q116,bullying,Bullying is rare,0.53,0.29,-0.24
+29Q270,bullying,Bullying is rare,0.6,0.22,-0.38
+29Q327,bullying,Bullying is rare,0.52,0.3,-0.22
+84Q304,bullying,Bullying is rare,0.55,0.48,-0.07
+84Q320,bullying,Bullying is rare,0.64,0.52,-0.12
+08X448,bullying,Bullying is rare,0.58,0.2,-0.38
+09X644,bullying,Bullying is rare,0.59,0.4,-0.19
+13K915,bullying,Bullying is rare,0.48,0.19,-0.29
+16K688,bullying,Bullying is rare,0.74,0.47,-0.27
+22K109,bullying,Bullying is rare,0.56,0.5,-0.06
+26Q178,bullying,Bullying is rare,0.54,0.14,-0.4
+27Q400,bullying,Bullying is rare,0.61,0.34,-0.27
+31R028,bullying,Bullying is rare,0.52,0.23,-0.29
+31R063,bullying,Bullying is rare,0.51,0.14,-0.37
+84K937,bullying,Bullying is rare,0.52,0.33,-0.19
+84M350,bullying,Bullying is rare,0.54,0.36,-0.18
+84X407,bullying,Bullying is rare,0.61,0.51,-0.1
+84X614,bullying,Bullying is rare,0.72,0.45,-0.27
+04M377,bullying,Bullying is rare,0.57,0.65,0.08
+08X269,bullying,Bullying is rare,0.53,0.48,-0.05
+09X117,bullying,Bullying is rare,0.55,0.29,-0.26
+10X331,bullying,Bullying is rare,0.6,0.59,-0.01
+10X524,bullying,Bullying is rare,0.71,0.48,-0.23
+13K419,bullying,Bullying is rare,0.64,0.39,-0.25
+16K455,bullying,Bullying is rare,0.65,0.55,-0.1
+19K678,bullying,Bullying is rare,0.57,0.29,-0.28
+27Q333,bullying,Bullying is rare,0.51,0.28,-0.23
+27Q351,bullying,Bullying is rare,0.65,0.62,-0.03
+28Q332,bullying,Bullying is rare,0.58,0.86,0.28
+31R049,bullying,Bullying is rare,0.56,0.41,-0.15
+84K879,bullying,Bullying is rare,0.69,0.38,-0.31
+05M157,bullying,Bullying is rare,0.52,0.44,-0.08
+07X031,bullying,Bullying is rare,0.64,0.51,-0.13
+07X259,bullying,Bullying is rare,0.65,0.24,-0.41
+10X118,bullying,Bullying is rare,0.55,0.26,-0.29
+10X315,bullying,Bullying is rare,0.59,0.81,0.22
+19K292,bullying,Bullying is rare,0.58,0.16,-0.42
+29Q192,bullying,Bullying is rare,0.52,0.43,-0.09
+84K744,bullying,Bullying is rare,0.64,0.38,-0.26
+84K746,bullying,Bullying is rare,0.53,0.64,0.11
+84M204,bullying,Bullying is rare,0.55,0.45,-0.1
+84X649,bullying,Bullying is rare,0.68,0.45,-0.23
+08X367,bullying,Bullying is rare,0.54,0.33,-0.21
+18K961,bullying,Bullying is rare,0.52,0.44,-0.08
+27Q043,bullying,Bullying is rare,0.45,0.06,-0.39
+29Q238,bullying,Bullying is rare,0.43,0.24,-0.19
+75Q075,bullying,Bullying is rare,0.55,0.79,0.24
+84K956,bullying,Bullying is rare,0.64,0.78,0.14
+84M433,bullying,Bullying is rare,0.69,0.47,-0.22
+84Q388,bullying,Bullying is rare,0.79,0.56,-0.23
+84R067,bullying,Bullying is rare,0.56,0.52,-0.04
+84X585,bullying,Bullying is rare,0.63,0.29,-0.34
+10X243,bullying,Bullying is rare,0.55,0.28,-0.27
+19K660,bullying,Bullying is rare,0.6,0.25,-0.35
+22K240,bullying,Bullying is rare,0.54,0.5,-0.04
+84K702,bullying,Bullying is rare,0.64,0.75,0.11
+84K911,bullying,Bullying is rare,0.6,0.6,0.0
+84M708,bullying,Bullying is rare,0.7,0.18,-0.52
+84Q340,bullying,Bullying is rare,0.58,0.61,0.03
+84X606,bullying,Bullying is rare,0.56,0.42,-0.14
+05M369,bullying,Bullying is rare,0.69,0.43,-0.26
+08X375,bullying,Bullying is rare,0.53,0.24,-0.29
+09X215,bullying,Bullying is rare,0.67,0.7,0.03
+17K181,bullying,Bullying is rare,0.48,0.13,-0.35
+17K246,bullying,Bullying is rare,0.5,0.31,-0.19
+18K066,bullying,Bullying is rare,0.49,0.45,-0.04
+18K068,bullying,Bullying is rare,0.42,0.48,0.06
+19K404,bullying,Bullying is rare,0.6,0.48,-0.12
+19K422,bullying,Bullying is rare,0.61,0.38,-0.23
+23K518,bullying,Bullying is rare,0.48,0.3,-0.18
+27Q183,bullying,Bullying is rare,0.44,0.19,-0.25
+27Q318,bullying,Bullying is rare,0.51,0.5,-0.01
+84K742,bullying,Bullying is rare,0.47,0.43,-0.04
+84X615,bullying,Bullying is rare,0.54,0.29,-0.25
+08X123,bullying,Bullying is rare,0.59,0.33,-0.26
+17K590,bullying,Bullying is rare,0.57,0.69,0.12
+17K722,bullying,Bullying is rare,0.58,0.57,-0.01
+18K366,bullying,Bullying is rare,0.54,0.5,-0.04
+23K522,bullying,Bullying is rare,0.57,0.56,-0.01
+29Q138,bullying,Bullying is rare,0.51,0.62,0.11
+84M861,bullying,Bullying is rare,0.48,0.52,0.04
+84X538,bullying,Bullying is rare,0.45,0.41,-0.04
+11X180,bullying,Bullying is rare,0.48,0.15,-0.33
+15K462,bullying,Bullying is rare,0.45,0.63,0.18
+17K061,bullying,Bullying is rare,0.56,0.27,-0.29
+19K409,bullying,Bullying is rare,0.6,0.5,-0.1
+23K668,bullying,Bullying is rare,0.46,0.36,-0.1
+27Q042,bullying,Bullying is rare,0.58,0.2,-0.38
+84Q342,bullying,Bullying is rare,0.48,0.37,-0.11
+11X370,bullying,Bullying is rare,0.57,0.48,-0.09
+31R061,bullying,Bullying is rare,0.49,0.19,-0.3
+84K785,bullying,Bullying is rare,0.69,0.62,-0.07
+04M964,bullying,Bullying is rare,0.4,0.35,-0.05
+07X343,bullying,Bullying is rare,0.67,0.74,0.07
+11X355,bullying,Bullying is rare,0.41,0.25,-0.16
+18K285,bullying,Bullying is rare,0.49,0.28,-0.21
+84K379,bullying,Bullying is rare,0.49,0.45,-0.04
+84Q372,bullying,Bullying is rare,0.42,0.38,-0.04
+28Q072,bullying,Bullying is rare,0.51,0.41,-0.1
+29Q059,bullying,Bullying is rare,0.4,0.3,-0.1
+84M085,bullying,Bullying is rare,0.69,0.42,-0.27
+84X492,bullying,Bullying is rare,0.48,0.29,-0.19
+20K030,bullying,Bullying is rare,0.4,0.14,-0.26
+27Q105,bullying,Bullying is rare,0.38,0.2,-0.18
+29Q147,bullying,Bullying is rare,0.44,0.3,-0.14
+84K769,bullying,Bullying is rare,0.66,0.6,-0.06
+84Q704,bullying,Bullying is rare,0.41,0.19,-0.22
+84X703,bullying,Bullying is rare,0.45,0.54,0.09
+10X254,bullying,Bullying is rare,0.49,0.14,-0.35
+12X273,bullying,Bullying is rare,0.53,0.5,-0.03
+23K671,bullying,Bullying is rare,0.46,0.36,-0.1
+30Q111,bullying,Bullying is rare,0.57,0.33,-0.24
+17K600,bullying,Bullying is rare,0.55,0.24,-0.31
+29Q356,bullying,Bullying is rare,0.52,0.3,-0.22
+84M338,bullying,Bullying is rare,0.5,0.15,-0.35
+84M481,bullying,Bullying is rare,0.41,0.37,-0.04
+84X627,bullying,Bullying is rare,0.47,0.61,0.14
+84X589,bullying,Bullying is rare,0.4,0.65,0.25
+84X630,bullying,Bullying is rare,0.57,0.67,0.1
